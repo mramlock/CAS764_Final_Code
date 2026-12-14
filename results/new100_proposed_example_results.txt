@@ -1,0 +1,2863 @@
+CAS 764 | three-method comparison | 100 queries
+Config: stat_weight=0.06, stat_guard=True, club_min=0.65, surname_threshold=0.75, season_accept=0.75, season_margin=0.1, fixture_accept=0.75, fixture_margin=0.1, player_accept=0.75, player_margin=0.1, player_min_plausible=0.75, loose_league=True, scoring=weighted, name_weight=0.7, candidate_min=0.7, w_name=0.4, w_team=0.35, w_pos=0.25
+Structured query fields are supplied; natural-language parsing is not tested.
+
+=====================================================================================
+QUERY N001: How many games did Robert Skov play for Union Berlin in 2024/25?
+CATEGORY: season_exact_name | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Robert Skov | Union Berlin | 2024/25 | Goals: 2, Assists: 2, Games: 15
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Robert Skov | Union Berlin | 2024/25 | Goals: 2, Assists: 2, Games: 15
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Robert Skov | Union Berlin | 2024/25 | Goals: 2, Assists: 2, Games: 15
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Robert Skov | Union Berlin | 2024/25 | Goals: 2, Assists: 2, Games: 15
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Robert Skov, Union Berlin, 2024/25'}]
+
+=====================================================================================
+QUERY N002: How many goals did Jiri Pavlenka score for Werder Bremen in 2023/24?
+CATEGORY: season_exact_name | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Jiri Pavlenka | Werder Bremen | 2023/24 | Goals: 0, Assists: 0, Games: 7
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Jiri Pavlenka | Werder Bremen | 2023/24 | Goals: 0, Assists: 0, Games: 7
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Jiri Pavlenka | Werder Bremen | 2023/24 | Goals: 0, Assists: 0, Games: 7
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Jiri Pavlenka | Werder Bremen | 2023/24 | Goals: 0, Assists: 0, Games: 7
+Score: 0.940 | Margin: 0.940 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'G', 'R': 0.0, 'final': 0.94, 'candidate': 'Jiri Pavlenka, Werder Bremen, 2023/24'}]
+
+=====================================================================================
+QUERY N003: How many goals did Oier Zarraga score for Athletic Club in 2021/22?
+CATEGORY: season_exact_name | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Oier Zarraga | Athletic Club | 2021/22 | Goals: 1, Assists: 0, Games: 31
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Oier Zarraga | Athletic Club | 2021/22 | Goals: 1, Assists: 0, Games: 31
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Oier Zarraga | Athletic Club | 2021/22 | Goals: 1, Assists: 0, Games: 31
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Oier Zarraga | Athletic Club | 2021/22 | Goals: 1, Assists: 0, Games: 31
+Score: 0.973 | Margin: 0.973 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'M', 'R': 0.55, 'final': 0.973, 'candidate': 'Oier Zarraga, Athletic Club, 2021/22'}]
+
+=====================================================================================
+QUERY N004: How many games did Kevin Spadanuda play for Ajaccio in 2022/23?
+CATEGORY: season_exact_name | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Kevin Spadanuda | Ajaccio | 2022/23 | Goals: 0, Assists: 1, Games: 22
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Kevin Spadanuda | Ajaccio | 2022/23 | Goals: 0, Assists: 1, Games: 22
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Kevin Spadanuda | Ajaccio | 2022/23 | Goals: 0, Assists: 1, Games: 22
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Kevin Spadanuda | Ajaccio | 2022/23 | Goals: 0, Assists: 1, Games: 22
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Kevin Spadanuda, Ajaccio, 2022/23'}]
+
+=====================================================================================
+QUERY N005: How many games did Theo Hrnández play for AC Milan in 2022/23?
+CATEGORY: season_typo | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Theo Hernández | AC Milan | 2022/23 | Goals: 4, Assists: 3, Games: 32
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Theo Hernández | AC Milan | 2022/23 | Goals: 4, Assists: 3, Games: 32
+Score: 0.980 | Margin: 0.980 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Theo Hernández | AC Milan | 2022/23 | Goals: 4, Assists: 3, Games: 32
+Score: 0.980 | Margin: 0.980 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 0.962962962962963, 'S': 0.980247, 'candidate': 'Theo Hernández, AC Milan, 2022/23'}]
+
+=====================================================================================
+QUERY N006: How many games did Fabien Lmoine play for Lorient in 2021/22?
+CATEGORY: season_typo | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Fabien Lemoine | Lorient | 2021/22 | Goals: 0, Assists: 1, Games: 21
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Fabien Lemoine | Lorient | 2021/22 | Goals: 0, Assists: 1, Games: 21
+Score: 0.980 | Margin: 0.980 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Fabien Lemoine | Lorient | 2021/22 | Goals: 0, Assists: 1, Games: 21
+Score: 0.980 | Margin: 0.980 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 0.962962962962963, 'S': 0.980247, 'candidate': 'Fabien Lemoine, Lorient, 2021/22'}]
+
+=====================================================================================
+QUERY N007: How many assists did Eric Junior Dina Ebibe have for Paris Saint Germain in 2021/22?
+CATEGORY: season_typo | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Eric Junior Dina Ebimbe | Paris Saint Germain | 2021/22 | Goals: 0, Assists: 0, Games: 10
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Eric Junior Dina Ebimbe | Paris Saint Germain | 2021/22 | Goals: 0, Assists: 0, Games: 10
+Score: 0.988 | Margin: 0.988 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Eric Junior Dina Ebimbe | Paris Saint Germain | 2021/22 | Goals: 0, Assists: 0, Games: 10
+Score: 0.989 | Margin: 0.989 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 0.9777777777777777, 'S': 0.988148, 'base': 0.9881, 'stat': 'assists', 'position': 'M', 'R': 1.0, 'final': 0.988859, 'candidate': 'Eric Junior Dina Ebimbe, Paris Saint Germain, 2021/22'}]
+
+=====================================================================================
+QUERY N008: How many assists did Javier Guera have for Valencia in 2022/23?
+CATEGORY: season_typo | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Javier Guerra | Valencia | 2022/23 | Goals: 1, Assists: 0, Games: 10
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Javier Guerra | Valencia | 2022/23 | Goals: 1, Assists: 0, Games: 10
+Score: 0.979 | Margin: 0.979 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Javier Guerra | Valencia | 2022/23 | Goals: 1, Assists: 0, Games: 10
+Score: 0.980 | Margin: 0.980 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 0.96, 'S': 0.978667, 'base': 0.9787, 'stat': 'assists', 'position': 'M', 'R': 1.0, 'final': 0.979947, 'candidate': 'Javier Guerra, Valencia, 2022/23'}]
+
+=====================================================================================
+QUERY N009: How many games did Giuseppe Pezzela play for Atalanta in 2021/22?
+CATEGORY: season_typo | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Giuseppe Pezzella | Atalanta | 2021/22 | Goals: 0, Assists: 2, Games: 21
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Giuseppe Pezzella | Atalanta | 2021/22 | Goals: 0, Assists: 2, Games: 21
+Score: 0.984 | Margin: 0.984 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Giuseppe Pezzella | Atalanta | 2021/22 | Goals: 0, Assists: 2, Games: 21
+Score: 0.984 | Margin: 0.984 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 0.9696969696969697, 'S': 0.983838, 'candidate': 'Giuseppe Pezzella, Atalanta, 2021/22'}]
+
+=====================================================================================
+QUERY N010: How many games did Victor Osimen play for Napoli in 2023/24?
+CATEGORY: season_typo | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Victor Osimhen | Napoli | 2023/24 | Goals: 15, Assists: 3, Games: 25
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Victor Osimhen | Napoli | 2023/24 | Goals: 15, Assists: 3, Games: 25
+Score: 0.980 | Margin: 0.980 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Victor Osimhen | Napoli | 2023/24 | Goals: 15, Assists: 3, Games: 25
+Score: 0.980 | Margin: 0.980 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 0.962962962962963, 'S': 0.980247, 'candidate': 'Victor Osimhen, Napoli, 2023/24'}]
+
+=====================================================================================
+QUERY N011: What were Alti's stats for Leganes in 2024/25?
+CATEGORY: season_surname_only | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Adrià Alti | Leganes | 2024/25 | Goals: 0, Assists: 0, Games: 22
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Adrià Alti | Leganes | 2024/25 | Goals: 0, Assists: 0, Games: 22
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Adrià Alti | Leganes | 2024/25 | Goals: 0, Assists: 0, Games: 22
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Adrià Alti, Leganes, 2024/25'}]
+
+=====================================================================================
+QUERY N012: How many games did McAtee play for Manchester City,Sheffield United in 2023/24?
+CATEGORY: season_surname_only | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: James McAtee | Manchester City,Sheffield United | 2023/24 | Goals: 3, Assists: 3, Games: 31
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: James McAtee | Manchester City,Sheffield United | 2023/24 | Goals: 3, Assists: 3, Games: 31
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: James McAtee | Manchester City,Sheffield United | 2023/24 | Goals: 3, Assists: 3, Games: 31
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'James McAtee, Manchester City,Sheffield United, 2023/24'}]
+
+=====================================================================================
+QUERY N013: How many goals did Aina score for Nottingham Forest in 2024/25?
+CATEGORY: season_surname_only | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Ola Aina | Nottingham Forest | 2024/25 | Goals: 2, Assists: 1, Games: 35
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Ola Aina | Nottingham Forest | 2024/25 | Goals: 2, Assists: 1, Games: 35
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Ola Aina | Nottingham Forest | 2024/25 | Goals: 2, Assists: 1, Games: 35
+Score: 0.949 | Margin: 0.949 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'D', 'R': 0.15, 'final': 0.949, 'candidate': 'Ola Aina, Nottingham Forest, 2024/25'}]
+
+=====================================================================================
+QUERY N014: How many games did Fiorillo play for Salernitana in 2021/22?
+CATEGORY: season_surname_only | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Vincenzo Fiorillo | Salernitana | 2021/22 | Goals: 0, Assists: 0, Games: 1
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Vincenzo Fiorillo | Salernitana | 2021/22 | Goals: 0, Assists: 0, Games: 1
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Vincenzo Fiorillo | Salernitana | 2021/22 | Goals: 0, Assists: 0, Games: 1
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Vincenzo Fiorillo, Salernitana, 2021/22'}]
+
+=====================================================================================
+QUERY N015: How many games did Mateta play for Crystal Palace in 2024/25?
+CATEGORY: season_surname_only | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Jean-Philippe Mateta | Crystal Palace | 2024/25 | Goals: 14, Assists: 2, Games: 37
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Jean-Philippe Mateta | Crystal Palace | 2024/25 | Goals: 14, Assists: 2, Games: 37
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Jean-Philippe Mateta | Crystal Palace | 2024/25 | Goals: 14, Assists: 2, Games: 37
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Jean-Philippe Mateta, Crystal Palace, 2024/25'}]
+
+=====================================================================================
+QUERY N016: How many goals did Alex Baena score for Villarreal in 2023/24?
+CATEGORY: season_no_accents | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Álex Baena | Villarreal | 2023/24 | Goals: 2, Assists: 14, Games: 34
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Álex Baena | Villarreal | 2023/24 | Goals: 2, Assists: 14, Games: 34
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Álex Baena | Villarreal | 2023/24 | Goals: 2, Assists: 14, Games: 34
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Álex Baena | Villarreal | 2023/24 | Goals: 2, Assists: 14, Games: 34
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'F', 'R': 1.0, 'final': 1.0, 'candidate': 'Álex Baena, Villarreal, 2023/24'}]
+
+=====================================================================================
+QUERY N017: How many assists did Agustin Alvarez Martinez have for Sassuolo in 2022/23?
+CATEGORY: season_no_accents | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Agustín Álvarez Martínez | Sassuolo | 2022/23 | Goals: 1, Assists: 1, Games: 22
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Agustín Álvarez Martínez | Sassuolo | 2022/23 | Goals: 1, Assists: 1, Games: 22
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Agustín Álvarez Martínez | Sassuolo | 2022/23 | Goals: 1, Assists: 1, Games: 22
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Agustín Álvarez Martínez | Sassuolo | 2022/23 | Goals: 1, Assists: 1, Games: 22
+Score: 0.991 | Margin: 0.991 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'assists', 'position': 'F', 'R': 0.85, 'final': 0.991, 'candidate': 'Agustín Álvarez Martínez, Sassuolo, 2022/23'}]
+
+=====================================================================================
+QUERY N018: What were Guela Doue's stats for Rennes in 2023/24?
+CATEGORY: season_no_accents | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Guela Doué | Rennes | 2023/24 | Goals: 0, Assists: 2, Games: 24
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Guela Doué | Rennes | 2023/24 | Goals: 0, Assists: 2, Games: 24
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Guela Doué | Rennes | 2023/24 | Goals: 0, Assists: 2, Games: 24
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Guela Doué | Rennes | 2023/24 | Goals: 0, Assists: 2, Games: 24
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Guela Doué, Rennes, 2023/24'}]
+
+=====================================================================================
+QUERY N019: How many goals did Giacomo score for Sassuolo in 2021/22?
+CATEGORY: season_shared_first_name | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Giacomo Satalino, Sassuolo, 2021/22 | Giacomo Raspadori, Sassuolo, 2021/22
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.030 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Giacomo Raspadori, Sassuolo, 2021/22 | Giacomo Satalino, Sassuolo, 2021/22
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'F', 'R': 1.0, 'final': 1.0, 'candidate': 'Giacomo Raspadori, Sassuolo, 2021/22'}, {'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'unknown', 'R': 0.5, 'final': 0.97, 'candidate': 'Giacomo Satalino, Sassuolo, 2021/22'}]
+
+=====================================================================================
+QUERY N020: How many goals did midfielder Iván score for Cadiz in 2021/22?
+CATEGORY: season_position_still_ambiguous | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.973 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Iván Alejo, Cadiz, 2021/22 | Iván Chapela, Cadiz, 2021/22
+Score breakdown (top 3): [{'team': 1.0, 'position': 'M', 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'R': 0.55, 'final': 0.973, 'candidate': 'Iván Alejo, Cadiz, 2021/22'}, {'team': 1.0, 'position': 'M', 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'R': 0.55, 'final': 0.973, 'candidate': 'Iván Chapela, Cadiz, 2021/22'}]
+
+=====================================================================================
+QUERY N021: What were forward Giovanni's stats for Napoli in 2024/25?
+CATEGORY: season_position_disambiguates | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Giovanni Simeone | Napoli | 2024/25 | Goals: 1, Assists: 1, Games: 30
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Giovanni Simeone | Napoli | 2024/25 | Goals: 1, Assists: 1, Games: 30
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'position': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Giovanni Simeone, Napoli, 2024/25'}]
+
+=====================================================================================
+QUERY N022: What were defender Juan's stats for Osasuna in 2021/22?
+CATEGORY: season_position_disambiguates | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Juan Cruz | Osasuna | 2021/22 | Goals: 0, Assists: 0, Games: 23
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Juan Cruz | Osasuna | 2021/22 | Goals: 0, Assists: 0, Games: 23
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'position': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Juan Cruz, Osasuna, 2021/22'}]
+
+=====================================================================================
+QUERY N023: What were Alessandro's stats for Torino in 2023/24?
+CATEGORY: season_shared_first_name | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Alessandro Dellavalle, Torino, 2023/24 | Alessandro Buongiorno, Torino, 2023/24
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Alessandro Dellavalle, Torino, 2023/24 | Alessandro Buongiorno, Torino, 2023/24
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Alessandro Dellavalle, Torino, 2023/24'}, {'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Alessandro Buongiorno, Torino, 2023/24'}]
+
+=====================================================================================
+QUERY N024: How many goals did defender Álex score for Las Palmas in 2024/25?
+CATEGORY: season_position_still_ambiguous | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.949 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Álex Suárez, Las Palmas, 2024/25 | Álex Muñoz, Las Palmas, 2024/25
+Score breakdown (top 3): [{'team': 1.0, 'position': 'D', 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'R': 0.15, 'final': 0.949, 'candidate': 'Álex Suárez, Las Palmas, 2024/25'}, {'team': 1.0, 'position': 'D', 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'R': 0.15, 'final': 0.949, 'candidate': 'Álex Muñoz, Las Palmas, 2024/25'}]
+
+=====================================================================================
+QUERY N025: How many games did Antonio play for Salernitana in 2022/23?
+CATEGORY: season_shared_first_name | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Antonio Iervolino, Salernitana, 2022/23 | Antonio Candreva, Salernitana, 2022/23
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Antonio Iervolino, Salernitana, 2022/23 | Antonio Candreva, Salernitana, 2022/23
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Antonio Iervolino, Salernitana, 2022/23'}, {'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Antonio Candreva, Salernitana, 2022/23'}]
+
+=====================================================================================
+QUERY N026: What were defender Alessandro's stats for Cagliari in 2023/24?
+CATEGORY: season_position_disambiguates | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Alessandro Di Pardo | Cagliari | 2023/24 | Goals: 0, Assists: 0, Games: 15
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Alessandro Di Pardo | Cagliari | 2023/24 | Goals: 0, Assists: 0, Games: 15
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'position': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Alessandro Di Pardo, Cagliari, 2023/24'}]
+
+=====================================================================================
+QUERY N027: What were defender Unai's stats for Athletic Club in 2021/22?
+CATEGORY: season_position_disambiguates | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Unai Núñez | Athletic Club | 2021/22 | Goals: 0, Assists: 0, Games: 9
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Unai Núñez | Athletic Club | 2021/22 | Goals: 0, Assists: 0, Games: 9
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'position': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Unai Núñez, Athletic Club, 2021/22'}]
+
+=====================================================================================
+QUERY N028: How many goals did midfielder Marc score for Barcelona in 2024/25?
+CATEGORY: season_position_still_ambiguous | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.973 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Marc Casadó, Barcelona, 2024/25 | Marc Bernal, Barcelona, 2024/25
+Score breakdown (top 3): [{'team': 1.0, 'position': 'M', 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'R': 0.55, 'final': 0.973, 'candidate': 'Marc Casadó, Barcelona, 2024/25'}, {'team': 1.0, 'position': 'M', 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'R': 0.55, 'final': 0.973, 'candidate': 'Marc Bernal, Barcelona, 2024/25'}]
+
+=====================================================================================
+QUERY N029: What were goalkeeper Luis's stats for Almeria in 2023/24?
+CATEGORY: season_position_disambiguates | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Luís Maximiano | Almeria | 2023/24 | Goals: 0, Assists: 0, Games: 33
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Luís Maximiano | Almeria | 2023/24 | Goals: 0, Assists: 0, Games: 33
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'position': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Luís Maximiano, Almeria, 2023/24'}]
+
+=====================================================================================
+QUERY N030: What were Christian's stats for Brentford in 2021/22?
+CATEGORY: season_shared_first_name | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Christian Eriksen, Brentford, 2021/22 | Christian Nørgaard, Brentford, 2021/22
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Christian Eriksen, Brentford, 2021/22 | Christian Nørgaard, Brentford, 2021/22
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Christian Eriksen, Brentford, 2021/22'}, {'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Christian Nørgaard, Brentford, 2021/22'}]
+
+=====================================================================================
+QUERY N031: How many assists did Óscar have for Rayo Vallecano in 2024/25?
+CATEGORY: season_shared_first_name | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Óscar Trejo, Rayo Vallecano, 2024/25 | Óscar Valentín, Rayo Vallecano, 2024/25
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Óscar Trejo, Rayo Vallecano, 2024/25 | Óscar Valentín, Rayo Vallecano, 2024/25
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'assists', 'position': 'M', 'R': 1.0, 'final': 1.0, 'candidate': 'Óscar Trejo, Rayo Vallecano, 2024/25'}, {'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'assists', 'position': 'M', 'R': 1.0, 'final': 1.0, 'candidate': 'Óscar Valentín, Rayo Vallecano, 2024/25'}]
+
+=====================================================================================
+QUERY N032: What were Arnau Puigmal's stats for Almeria?
+CATEGORY: season_missing_season | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Arnau Puigmal | Almeria | 2022/23 | Goals: 1, Assists: 0, Games: 22
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Arnau Puigmal | Almeria | 2022/23 | Goals: 1, Assists: 0, Games: 22
+Score: 1.000 | Margin: 1.000 | Candidates: 2
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Arnau Puigmal, Almeria, 2022/23 | Arnau Puigmal, Almeria, 2023/24
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Arnau Puigmal, Almeria, 2022/23'}, {'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Arnau Puigmal, Almeria, 2023/24'}]
+
+=====================================================================================
+QUERY N033: How many games did Marcus Coco play for Nantes?
+CATEGORY: season_missing_season | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Marcus Coco | Nantes | 2021/22 | Goals: 1, Assists: 1, Games: 24
+Score: 1.000 | Margin: 0.000 | Candidates: 4
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Marcus Coco | Nantes | 2021/22 | Goals: 1, Assists: 1, Games: 24
+Score: 1.000 | Margin: 1.000 | Candidates: 4
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 4
+Correct final decision: YES
+Clarification: Which one did you mean? Marcus Coco, Nantes, 2021/22 | Marcus Coco, Nantes, 2022/23 | Marcus Coco, Nantes, 2023/24
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Marcus Coco, Nantes, 2021/22'}, {'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Marcus Coco, Nantes, 2022/23'}, {'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Marcus Coco, Nantes, 2023/24'}]
+
+=====================================================================================
+QUERY N034: How many goals did Joe Ayodele-Aribo score for Southampton?
+CATEGORY: season_missing_season | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Joe Ayodele-Aribo | Southampton | 2022/23 | Goals: 2, Assists: 0, Games: 21
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Joe Ayodele-Aribo | Southampton | 2022/23 | Goals: 2, Assists: 0, Games: 21
+Score: 1.000 | Margin: 1.000 | Candidates: 2
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.051 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Joe Ayodele-Aribo, Southampton, 2022/23 | Joe Ayodele-Aribo, Southampton, 2024/25
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'F', 'R': 1.0, 'final': 1.0, 'candidate': 'Joe Ayodele-Aribo, Southampton, 2022/23'}, {'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'D', 'R': 0.15, 'final': 0.949, 'candidate': 'Joe Ayodele-Aribo, Southampton, 2024/25'}]
+
+=====================================================================================
+QUERY N035: How many games did Ross Barkley play for Chelsea?
+CATEGORY: season_transfer_team_pins_season | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Ross Barkley | Chelsea | 2021/22 | Goals: 1, Assists: 0, Games: 6
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Ross Barkley | Chelsea | 2021/22 | Goals: 1, Assists: 0, Games: 6
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Ross Barkley | Chelsea | 2021/22 | Goals: 1, Assists: 0, Games: 6
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Ross Barkley | Chelsea | 2021/22 | Goals: 1, Assists: 0, Games: 6
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Ross Barkley, Chelsea, 2021/22'}]
+
+=====================================================================================
+QUERY N036: What were Brennan Johnson's stats for Nottingham Forest,Tottenham?
+CATEGORY: season_transfer_team_pins_season | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Brennan Johnson | Nottingham Forest,Tottenham | 2023/24 | Goals: 5, Assists: 10, Games: 35
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Brennan Johnson | Nottingham Forest,Tottenham | 2023/24 | Goals: 5, Assists: 10, Games: 35
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Brennan Johnson | Nottingham Forest,Tottenham | 2023/24 | Goals: 5, Assists: 10, Games: 35
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Brennan Johnson | Nottingham Forest,Tottenham | 2023/24 | Goals: 5, Assists: 10, Games: 35
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Brennan Johnson, Nottingham Forest,Tottenham, 2023/24'}]
+
+=====================================================================================
+QUERY N037: What were Riccardo Sottil's stats for AC Milan,Fiorentina?
+CATEGORY: season_transfer_team_pins_season | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Riccardo Sottil | AC Milan,Fiorentina | 2024/25 | Goals: 1, Assists: 1, Games: 24
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Riccardo Sottil | AC Milan,Fiorentina | 2024/25 | Goals: 1, Assists: 1, Games: 24
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Riccardo Sottil | AC Milan,Fiorentina | 2024/25 | Goals: 1, Assists: 1, Games: 24
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Riccardo Sottil | AC Milan,Fiorentina | 2024/25 | Goals: 1, Assists: 1, Games: 24
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Riccardo Sottil, AC Milan,Fiorentina, 2024/25'}]
+
+=====================================================================================
+QUERY N038: How many games did Opa Nguette play for Brest,Lyon in 2021/22?
+CATEGORY: season_wrong_team | TYPE: season_player
+EXPECTED DECISION: no_match
+EXPECTED ANSWER: no_match
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+Score breakdown (top 3): []
+
+=====================================================================================
+QUERY N039: How many assists did Moisés Caicedo have for Aston Villa,Manchester United in 2024/25?
+CATEGORY: season_wrong_team | TYPE: season_player
+EXPECTED DECISION: no_match
+EXPECTED ANSWER: no_match
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+Score breakdown (top 3): []
+
+=====================================================================================
+QUERY N040: What were Hennes Behrens's stats for Bayern Munich,Mainz 05 in 2024/25?
+CATEGORY: season_wrong_team | TYPE: season_player
+EXPECTED DECISION: no_match
+EXPECTED ANSWER: no_match
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+Score breakdown (top 3): []
+
+=====================================================================================
+QUERY N041: How many assists did Tasos Duvkas have for Como in 2024/25?
+CATEGORY: season_double_typo | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Tasos Douvikas | Como | 2024/25 | Goals: 2, Assists: 2, Games: 13
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Tasos Douvikas | Como | 2024/25 | Goals: 2, Assists: 2, Games: 13
+Score: 0.959 | Margin: 0.959 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Tasos Douvikas | Como | 2024/25 | Goals: 2, Assists: 2, Games: 13
+Score: 0.952 | Margin: 0.952 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 0.923076923076923, 'S': 0.958974, 'base': 0.959, 'stat': 'assists', 'position': 'F', 'R': 0.85, 'final': 0.952436, 'candidate': 'Tasos Douvikas, Como, 2024/25'}]
+
+=====================================================================================
+QUERY N042: How many assists did Matìas Soulè Mavno have for Roma in 2024/25?
+CATEGORY: season_double_typo | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Matìas Soulè Malvano | Roma | 2024/25 | Goals: 5, Assists: 5, Games: 27
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Matìas Soulè Malvano | Roma | 2024/25 | Goals: 5, Assists: 5, Games: 27
+Score: 0.972 | Margin: 0.972 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Matìas Soulè Malvano | Roma | 2024/25 | Goals: 5, Assists: 5, Games: 27
+Score: 0.932 | Margin: 0.932 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 0.9473684210526316, 'S': 0.97193, 'base': 0.9719, 'stat': 'assists', 'position': 'D', 'R': 0.3, 'final': 0.931614, 'candidate': 'Matìas Soulè Malvano, Roma, 2024/25'}]
+
+=====================================================================================
+QUERY N043: What were Adam Lllaa's stats for Brighton in 2023/24?
+CATEGORY: season_double_typo | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Adam Lallana | Brighton | 2023/24 | Goals: 0, Assists: 1, Games: 25
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Adam Lallana | Brighton | 2023/24 | Goals: 0, Assists: 1, Games: 25
+Score: 0.952 | Margin: 0.952 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Adam Lallana | Brighton | 2023/24 | Goals: 0, Assists: 1, Games: 25
+Score: 0.952 | Margin: 0.952 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 0.9090909090909091, 'S': 0.951515, 'candidate': 'Adam Lallana, Brighton, 2023/24'}]
+
+=====================================================================================
+QUERY N044: How many games did Simone Scufeft play for Cagliari in 2023/24?
+CATEGORY: season_transposed_letters | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Simone Scuffet | Cagliari | 2023/24 | Goals: 0, Assists: 0, Games: 31
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Simone Scuffet | Cagliari | 2023/24 | Goals: 0, Assists: 0, Games: 31
+Score: 0.962 | Margin: 0.962 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Simone Scuffet | Cagliari | 2023/24 | Goals: 0, Assists: 0, Games: 31
+Score: 0.962 | Margin: 0.962 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 0.9285714285714286, 'S': 0.961905, 'candidate': 'Simone Scuffet, Cagliari, 2023/24'}]
+
+=====================================================================================
+QUERY N045: How many goals did Keven Schlotetrbeck score for Bochum,Freiburg in 2022/23?
+CATEGORY: season_transposed_letters | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Keven Schlotterbeck | Bochum,Freiburg | 2022/23 | Goals: 2, Assists: 0, Games: 15
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Keven Schlotterbeck | Bochum,Freiburg | 2022/23 | Goals: 2, Assists: 0, Games: 15
+Score: 0.972 | Margin: 0.972 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Keven Schlotterbeck | Bochum,Freiburg | 2022/23 | Goals: 2, Assists: 0, Games: 15
+Score: 0.923 | Margin: 0.923 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 0.9473684210526316, 'S': 0.97193, 'base': 0.9719, 'stat': 'goals', 'position': 'D', 'R': 0.15, 'final': 0.922614, 'candidate': 'Keven Schlotterbeck, Bochum,Freiburg, 2022/23'}]
+
+=====================================================================================
+QUERY N046: How many goals did Enric Franquesa score in 2021/22?
+CATEGORY: season_no_team | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Enric Franquesa | Levante | 2021/22 | Goals: 0, Assists: 0, Games: 16
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Enric Franquesa | Levante | 2021/22 | Goals: 0, Assists: 0, Games: 16
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Enric Franquesa | Levante | 2021/22 | Goals: 0, Assists: 0, Games: 16
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Enric Franquesa | Levante | 2021/22 | Goals: 0, Assists: 0, Games: 16
+Score: 0.949 | Margin: 0.949 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'D', 'R': 0.15, 'final': 0.949, 'candidate': 'Enric Franquesa, Levante, 2021/22'}]
+
+=====================================================================================
+QUERY N047: How many goals did Ciro Immobile score in 2023/24?
+CATEGORY: season_no_team | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Ciro Immobile | Lazio | 2023/24 | Goals: 7, Assists: 1, Games: 31
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Ciro Immobile | Lazio | 2023/24 | Goals: 7, Assists: 1, Games: 31
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Ciro Immobile | Lazio | 2023/24 | Goals: 7, Assists: 1, Games: 31
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Ciro Immobile | Lazio | 2023/24 | Goals: 7, Assists: 1, Games: 31
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'F', 'R': 1.0, 'final': 1.0, 'candidate': 'Ciro Immobile, Lazio, 2023/24'}]
+
+=====================================================================================
+QUERY N048: How many goals did Jérôme score in 2021/22?
+CATEGORY: season_first_name_no_team | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 10
+Correct final decision: YES
+Clarification: Which one did you mean? Jerome Phojo, Clermont Foot, 2021/22 | Jérôme Boateng, Lyon, 2021/22 | Jérôme Roussillon, Wolfsburg, 2021/22
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.970 | Margin: 0.021 | Candidates: 10
+Correct final decision: YES
+Clarification: Which one did you mean? Jerome Phojo, Clermont Foot, 2021/22 | Jérôme Boateng, Lyon, 2021/22 | Jérôme Roussillon, Wolfsburg, 2021/22
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'unknown', 'R': 0.5, 'final': 0.97, 'candidate': 'Jerome Phojo, Clermont Foot, 2021/22'}, {'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'D', 'R': 0.15, 'final': 0.949, 'candidate': 'Jérôme Boateng, Lyon, 2021/22'}, {'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'D', 'R': 0.15, 'final': 0.949, 'candidate': 'Jérôme Roussillon, Wolfsburg, 2021/22'}]
+
+=====================================================================================
+QUERY N049: What were Hugo Álvaez's stats for Celta Vigo in 2023/24?
+CATEGORY: season_typo_with_shared_first_name | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Hugo Álvarez | Celta Vigo | 2023/24 | Goals: 1, Assists: 1, Games: 12
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Hugo Álvarez | Celta Vigo | 2023/24 | Goals: 1, Assists: 1, Games: 12
+Score: 0.977 | Margin: 0.977 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Hugo Álvarez | Celta Vigo | 2023/24 | Goals: 1, Assists: 1, Games: 12
+Score: 0.977 | Margin: 0.977 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 0.9565217391304348, 'S': 0.976812, 'candidate': 'Hugo Álvarez, Celta Vigo, 2023/24'}]
+
+=====================================================================================
+QUERY N050: How many goals did Oliver Nowood score for Sheffield United in 2023/24?
+CATEGORY: season_typo_with_shared_first_name | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Oliver Norwood | Sheffield United | 2023/24 | Goals: 1, Assists: 0, Games: 27
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Oliver Norwood | Sheffield United | 2023/24 | Goals: 1, Assists: 0, Games: 27
+Score: 0.980 | Margin: 0.980 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Oliver Norwood | Sheffield United | 2023/24 | Goals: 1, Assists: 0, Games: 27
+Score: 0.954 | Margin: 0.954 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 0.962962962962963, 'S': 0.980247, 'base': 0.9802, 'stat': 'goals', 'position': 'M', 'R': 0.55, 'final': 0.954432, 'candidate': 'Oliver Norwood, Sheffield United, 2023/24'}]
+
+=====================================================================================
+QUERY N051: How many points did Man Utd finish with in 2023/24?
+CATEGORY: team_alias | TYPE: season_team
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Manchester United | 2023/24 | League position: 8, Points: 60
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Manchester United | 2023/24 | League position: 8, Points: 60
+Score: 1.000 | Margin: 0.188 | Candidates: 3
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Manchester United | 2023/24 | League position: 8, Points: 60
+Score: 1.000 | Margin: 0.188 | Candidates: 3
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Manchester United 2023/24'}, {'name': 0.8125, 'S': 0.8125, 'candidate': 'Manchester City 2023/24'}, {'name': 0.7272727272727273, 'S': 0.727273, 'candidate': 'Newcastle United 2023/24'}]
+
+=====================================================================================
+QUERY N052: How many points did Inter Milan finish with in 2024/25?
+CATEGORY: team_alias | TYPE: season_team
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Inter | 2024/25 | League position: 2, Points: 81
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Inter | 2024/25 | League position: 2, Points: 81
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Inter | 2024/25 | League position: 2, Points: 81
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Inter 2024/25'}]
+
+=====================================================================================
+QUERY N053: How many points did PSG finish with in 2024/25?
+CATEGORY: team_alias | TYPE: season_team
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Paris Saint Germain | 2024/25 | League position: 1, Points: 84
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Paris Saint Germain | 2024/25 | League position: 1, Points: 84
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Paris Saint Germain | 2024/25 | League position: 1, Points: 84
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Paris Saint Germain 2024/25'}]
+
+=====================================================================================
+QUERY N054: How many points did Spurs finish with in 2021/22?
+CATEGORY: team_alias | TYPE: season_team
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Tottenham | 2021/22 | League position: 4, Points: 71
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Tottenham | 2021/22 | League position: 4, Points: 71
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Tottenham | 2021/22 | League position: 4, Points: 71
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Tottenham 2021/22'}]
+
+=====================================================================================
+QUERY N055: Where did Juvetus finish in the league in 2024/25?
+CATEGORY: team_typo | TYPE: season_team
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Juventus | 2024/25 | League position: 4, Points: 70
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Juventus | 2024/25 | League position: 4, Points: 70
+Score: 0.933 | Margin: 0.933 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Juventus | 2024/25 | League position: 4, Points: 70
+Score: 0.933 | Margin: 0.933 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 0.9333333333333332, 'S': 0.933333, 'candidate': 'Juventus 2024/25'}]
+
+=====================================================================================
+QUERY N056: Where did Veneia finish in the league in 2021/22?
+CATEGORY: team_typo | TYPE: season_team
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Venezia | 2021/22 | League position: 20, Points: 27
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Venezia | 2021/22 | League position: 20, Points: 27
+Score: 0.923 | Margin: 0.209 | Candidates: 2
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Venezia | 2021/22 | League position: 20, Points: 27
+Score: 0.923 | Margin: 0.209 | Candidates: 2
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 0.923076923076923, 'S': 0.923077, 'candidate': 'Venezia 2021/22'}, {'name': 0.7142857142857143, 'S': 0.714286, 'candidate': 'Valencia 2021/22'}]
+
+=====================================================================================
+QUERY N057: Where did Salerntana finish in the league in 2021/22?
+CATEGORY: team_typo | TYPE: season_team
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Salernitana | 2021/22 | League position: 17, Points: 31
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Salernitana | 2021/22 | League position: 17, Points: 31
+Score: 0.952 | Margin: 0.952 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Salernitana | 2021/22 | League position: 17, Points: 31
+Score: 0.952 | Margin: 0.952 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 0.9523809523809524, 'S': 0.952381, 'candidate': 'Salernitana 2021/22'}]
+
+=====================================================================================
+QUERY N058: How many points did Athletic Club get in 22/23?
+CATEGORY: team_season_format | TYPE: season_team
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Athletic Club | 2022/23 | League position: 8, Points: 51
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Athletic Club | 2022/23 | League position: 8, Points: 51
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Athletic Club | 2022/23 | League position: 8, Points: 51
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Athletic Club | 2022/23 | League position: 8, Points: 51
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Athletic Club 2022/23'}]
+
+=====================================================================================
+QUERY N059: How many points did Manchester City get in 2023-24?
+CATEGORY: team_season_format | TYPE: season_team
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Manchester City | 2023/24 | League position: 1, Points: 91
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Manchester City | 2023/24 | League position: 1, Points: 91
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Manchester City | 2023/24 | League position: 1, Points: 91
+Score: 1.000 | Margin: 0.188 | Candidates: 2
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Manchester City | 2023/24 | League position: 1, Points: 91
+Score: 1.000 | Margin: 0.188 | Candidates: 2
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Manchester City 2023/24'}, {'name': 0.8125, 'S': 0.8125, 'candidate': 'Manchester United 2023/24'}]
+
+=====================================================================================
+QUERY N060: How many points did Sevilla earn?
+CATEGORY: team_missing_season | TYPE: season_team
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Sevilla | 2021/22 | League position: 4, Points: 70
+Score: 1.000 | Margin: 0.000 | Candidates: 4
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Sevilla | 2021/22 | League position: 4, Points: 70
+Score: 1.000 | Margin: 0.167 | Candidates: 8
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 8
+Correct final decision: YES
+Clarification: Which one did you mean? Sevilla 2021/22 | Sevilla 2022/23 | Sevilla 2023/24
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Sevilla 2021/22'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Sevilla 2022/23'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Sevilla 2023/24'}]
+
+=====================================================================================
+QUERY N061: How many points did Mallorca earn?
+CATEGORY: team_missing_season | TYPE: season_team
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Mallorca | 2021/22 | League position: 16, Points: 39
+Score: 1.000 | Margin: 0.000 | Candidates: 4
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Mallorca | 2021/22 | League position: 16, Points: 39
+Score: 1.000 | Margin: 1.000 | Candidates: 4
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 4
+Correct final decision: YES
+Clarification: Which one did you mean? Mallorca 2021/22 | Mallorca 2022/23 | Mallorca 2023/24
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Mallorca 2021/22'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Mallorca 2022/23'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Mallorca 2023/24'}]
+
+=====================================================================================
+QUERY N062: How many points did Eintracht Frankfurt earn?
+CATEGORY: team_missing_season | TYPE: season_team
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Eintracht Frankfurt | 2021/22 | League position: 12, Points: 42
+Score: 1.000 | Margin: 0.000 | Candidates: 4
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Eintracht Frankfurt | 2021/22 | League position: 12, Points: 42
+Score: 1.000 | Margin: 1.000 | Candidates: 4
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 4
+Correct final decision: YES
+Clarification: Which one did you mean? Eintracht Frankfurt 2021/22 | Eintracht Frankfurt 2022/23 | Eintracht Frankfurt 2023/24
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Eintracht Frankfurt 2021/22'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Eintracht Frankfurt 2022/23'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Eintracht Frankfurt 2023/24'}]
+
+=====================================================================================
+QUERY N063: How many points did Bayer Leverkusen earn?
+CATEGORY: team_missing_season | TYPE: season_team
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Bayer Leverkusen | 2021/22 | League position: 3, Points: 64
+Score: 1.000 | Margin: 0.000 | Candidates: 4
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Bayer Leverkusen | 2021/22 | League position: 3, Points: 64
+Score: 1.000 | Margin: 1.000 | Candidates: 4
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 4
+Correct final decision: YES
+Clarification: Which one did you mean? Bayer Leverkusen 2021/22 | Bayer Leverkusen 2022/23 | Bayer Leverkusen 2023/24
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Bayer Leverkusen 2021/22'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Bayer Leverkusen 2022/23'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Bayer Leverkusen 2023/24'}]
+
+=====================================================================================
+QUERY N064: How many points did Real Sociedad earn in 2025/26?
+CATEGORY: team_out_of_scope | TYPE: season_team
+EXPECTED DECISION: no_match
+EXPECTED ANSWER: no_match
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+Score breakdown (top 3): []
+
+=====================================================================================
+QUERY N065: How many points did Celta Vigo earn in 2019/20?
+CATEGORY: team_out_of_scope | TYPE: season_team
+EXPECTED DECISION: no_match
+EXPECTED ANSWER: no_match
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+Score breakdown (top 3): []
+
+=====================================================================================
+QUERY N066: What was the score when VfB Stuttgart hosted Freiburg on 2023-09-02?
+CATEGORY: fixture_by_date | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: VfB Stuttgart 5-0 Freiburg (2023-09-02)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: VfB Stuttgart 5-0 Freiburg (2023-09-02)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: VfB Stuttgart 5-0 Freiburg (2023-09-02)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: VfB Stuttgart 5-0 Freiburg (2023-09-02)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'VfB Stuttgart vs Freiburg (2023-09-02)'}]
+
+=====================================================================================
+QUERY N067: What was the score when Lazio hosted Como on 2025-01-10?
+CATEGORY: fixture_by_date | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Lazio 1-1 Como (2025-01-10)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Lazio 1-1 Como (2025-01-10)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Lazio 1-1 Como (2025-01-10)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Lazio 1-1 Como (2025-01-10)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Lazio vs Como (2025-01-10)'}]
+
+=====================================================================================
+QUERY N068: What was the score when Lens hosted Rennes on 2023-08-20?
+CATEGORY: fixture_by_date | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Lens 1-1 Rennes (2023-08-20)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Lens 1-1 Rennes (2023-08-20)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Lens 1-1 Rennes (2023-08-20)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Lens 1-1 Rennes (2023-08-20)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Lens vs Rennes (2023-08-20)'}]
+
+=====================================================================================
+QUERY N069: What was the score when Sampdoria hosted Empoli on 2022-02-19?
+CATEGORY: fixture_by_date | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Sampdoria 2-0 Empoli (2022-02-19)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Sampdoria 2-0 Empoli (2022-02-19)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Sampdoria 2-0 Empoli (2022-02-19)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Sampdoria 2-0 Empoli (2022-02-19)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Sampdoria vs Empoli (2022-02-19)'}]
+
+=====================================================================================
+QUERY N070: What was the score when Sampdoria hosted Verona in 2021/22?
+CATEGORY: fixture_season_venue | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Sampdoria 3-1 Verona (2021-11-27)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Sampdoria 3-1 Verona (2021-11-27)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Sampdoria 3-1 Verona (2021-11-27)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Sampdoria 3-1 Verona (2021-11-27)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Sampdoria vs Verona (2021-11-27)'}]
+
+=====================================================================================
+QUERY N071: What was the score when Rennes hosted Angers in 2021/22?
+CATEGORY: fixture_season_venue | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Rennes 2-0 Angers (2022-03-06)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Rennes 2-0 Angers (2022-03-06)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Rennes 2-0 Angers (2022-03-06)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Rennes 2-0 Angers (2022-03-06)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Rennes vs Angers (2022-03-06)'}]
+
+=====================================================================================
+QUERY N072: What was the score when Clermont Foot hosted Angers in 2022/23?
+CATEGORY: fixture_season_venue | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Clermont Foot 2-1 Angers (2023-04-16)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Clermont Foot 2-1 Angers (2023-04-16)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Clermont Foot 2-1 Angers (2023-04-16)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Clermont Foot 2-1 Angers (2023-04-16)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Clermont Foot vs Angers (2023-04-16)'}]
+
+=====================================================================================
+QUERY N073: What was the score when Lorient hosted Lens in 2021/22?
+CATEGORY: fixture_season_venue | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Lorient 2-0 Lens (2022-02-06)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Lorient 2-0 Lens (2022-02-06)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Lorient 2-0 Lens (2022-02-06)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Lorient 2-0 Lens (2022-02-06)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Lorient vs Lens (2022-02-06)'}]
+
+=====================================================================================
+QUERY N074: What was the score when Aston Villa hosted Man City in 2021/22?
+CATEGORY: fixture_alias | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Aston Villa 1-2 Manchester City (2021-12-01)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Aston Villa 1-2 Manchester City (2021-12-01)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Aston Villa 1-2 Manchester City (2021-12-01)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Aston Villa vs Manchester City (2021-12-01)'}]
+
+=====================================================================================
+QUERY N075: What was the score when Villarreal hosted Barca in 2023/24?
+CATEGORY: fixture_alias | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Villarreal 3-4 Barcelona (2023-08-27)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Villarreal 3-4 Barcelona (2023-08-27)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Villarreal 3-4 Barcelona (2023-08-27)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Villarreal vs Barcelona (2023-08-27)'}]
+
+=====================================================================================
+QUERY N076: What was the score when Spurs hosted Aston Villa in 2023/24?
+CATEGORY: fixture_alias | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Tottenham 1-2 Aston Villa (2023-11-26)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Tottenham 1-2 Aston Villa (2023-11-26)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Tottenham 1-2 Aston Villa (2023-11-26)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Tottenham vs Aston Villa (2023-11-26)'}]
+
+=====================================================================================
+QUERY N077: What was the score between Bologna and Cagliari in 2024/25?
+CATEGORY: fixture_no_venue | TYPE: match
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=0.000, 2 candidates)
+Retrieved result: Cagliari 0-2 Bologna (2024-10-29)
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 2 candidates)
+Retrieved result: Cagliari 0-2 Bologna (2024-10-29)
+Score: 1.000 | Margin: 1.000 | Candidates: 2
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Fixture stage: ambiguous (S=1.000, gap=0.000, 2 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Cagliari vs Bologna (2024-10-29) | Bologna vs Cagliari (2025-03-02)
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Cagliari vs Bologna (2024-10-29)'}, {'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Bologna vs Cagliari (2025-03-02)'}]
+
+=====================================================================================
+QUERY N078: What was the score between Lille and Troyes in 2022/23?
+CATEGORY: fixture_no_venue | TYPE: match
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=0.000, 2 candidates)
+Retrieved result: Lille 5-1 Troyes (2023-01-15)
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 2 candidates)
+Retrieved result: Lille 5-1 Troyes (2023-01-15)
+Score: 1.000 | Margin: 1.000 | Candidates: 2
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Fixture stage: ambiguous (S=1.000, gap=0.000, 2 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Lille vs Troyes (2023-01-15) | Troyes vs Lille (2023-06-03)
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Lille vs Troyes (2023-01-15)'}, {'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Troyes vs Lille (2023-06-03)'}]
+
+=====================================================================================
+QUERY N079: What was the score between Monaco and Lorient in 2022/23?
+CATEGORY: fixture_no_venue | TYPE: match
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=0.000, 2 candidates)
+Retrieved result: Lorient 2-2 Monaco (2023-01-11)
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 2 candidates)
+Retrieved result: Lorient 2-2 Monaco (2023-01-11)
+Score: 1.000 | Margin: 1.000 | Candidates: 2
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Fixture stage: ambiguous (S=1.000, gap=0.000, 2 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Lorient vs Monaco (2023-01-11) | Monaco vs Lorient (2023-04-16)
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Lorient vs Monaco (2023-01-11)'}, {'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Monaco vs Lorient (2023-04-16)'}]
+
+=====================================================================================
+QUERY N080: What was the score between Eintracht Frankfurt and Bayern Munich in 2022/23?
+CATEGORY: fixture_no_venue | TYPE: match
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=0.000, 2 candidates)
+Retrieved result: Eintracht Frankfurt 1-6 Bayern Munich (2022-08-05)
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 2 candidates)
+Retrieved result: Eintracht Frankfurt 1-6 Bayern Munich (2022-08-05)
+Score: 1.000 | Margin: 1.000 | Candidates: 2
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Fixture stage: ambiguous (S=1.000, gap=0.000, 2 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Eintracht Frankfurt vs Bayern Munich (2022-08-05) | Bayern Munich vs Eintracht Frankfurt (2023-01-28)
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Eintracht Frankfurt vs Bayern Munich (2022-08-05)'}, {'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Bayern Munich vs Eintracht Frankfurt (2023-01-28)'}]
+
+=====================================================================================
+QUERY N081: What was the score in Torino vs Spezia?
+CATEGORY: fixture_no_season | TYPE: match
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=0.000, 4 candidates)
+Retrieved result: Spezia 1-0 Torino (2021-11-06)
+Score: 1.000 | Margin: 0.000 | Candidates: 4
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 4 candidates)
+Retrieved result: Spezia 1-0 Torino (2021-11-06)
+Score: 1.000 | Margin: 1.000 | Candidates: 4
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Fixture stage: ambiguous (S=1.000, gap=0.000, 4 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 4
+Correct final decision: YES
+Clarification: Which one did you mean? Spezia vs Torino (2021-11-06) | Torino vs Spezia (2022-04-23) | Torino vs Spezia (2023-01-15)
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Spezia vs Torino (2021-11-06)'}, {'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Torino vs Spezia (2022-04-23)'}, {'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Torino vs Spezia (2023-01-15)'}]
+
+=====================================================================================
+QUERY N082: What was the score in Paris Saint Germain vs Nice?
+CATEGORY: fixture_no_season | TYPE: match
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=0.000, 8 candidates)
+Retrieved result: Paris Saint Germain 0-0 Nice (2021-12-01)
+Score: 1.000 | Margin: 0.000 | Candidates: 8
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 8 candidates)
+Retrieved result: Paris Saint Germain 0-0 Nice (2021-12-01)
+Score: 1.000 | Margin: 1.000 | Candidates: 8
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Fixture stage: ambiguous (S=1.000, gap=0.000, 8 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 8
+Correct final decision: YES
+Clarification: Which one did you mean? Paris Saint Germain vs Nice (2021-12-01) | Nice vs Paris Saint Germain (2022-03-05) | Paris Saint Germain vs Nice (2022-10-01)
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Paris Saint Germain vs Nice (2021-12-01)'}, {'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Nice vs Paris Saint Germain (2022-03-05)'}, {'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Paris Saint Germain vs Nice (2022-10-01)'}]
+
+=====================================================================================
+QUERY N083: What was the score when Hoffenheim hosted Augsburg on 2022-08-30?
+CATEGORY: fixture_invalid_date | TYPE: match
+EXPECTED DECISION: no_match
+EXPECTED ANSWER: no_match
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+Score breakdown (top 3): []
+
+=====================================================================================
+QUERY N084: What was the score when Inter hosted Atalanta on 2024-03-02?
+CATEGORY: fixture_invalid_date | TYPE: match
+EXPECTED DECISION: no_match
+EXPECTED ANSWER: no_match
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+Score breakdown (top 3): []
+
+=====================================================================================
+QUERY N085: What was the score when Brighton hosted Brentford in Serie A in 2023/24?
+CATEGORY: fixture_wrong_league | TYPE: match
+EXPECTED DECISION: no_match
+EXPECTED ANSWER: no_match
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+Score breakdown (top 3): []
+
+=====================================================================================
+QUERY N086: How many goals did Theo Hernández score when Roma hosted Udinese in 2022/23?
+CATEGORY: player_not_in_match | TYPE: player
+EXPECTED DECISION: no_match
+EXPECTED ANSWER: no_match
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+Score breakdown (top 3): []
+
+=====================================================================================
+QUERY N087: How many minutes did Falcone play when Lecce hosted Bologna in 2024/25?
+CATEGORY: player_surname_only | TYPE: player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: m:serie-a|2024|19155303|p:4984 | {'goals': 0, 'assists': 0, 'minutes': 90, 'xg': 0.0, 'xa': 0.0}
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Wladimiro Falcone | Goals: 0, Assists: 0, Minutes: 90, xG: 0.0, xA: 0.0
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Wladimiro Falcone | Goals: 0, Assists: 0, Minutes: 90, xG: 0.0, xA: 0.0
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Wladimiro Falcone'}]
+
+=====================================================================================
+QUERY N088: What were Juan's stats when Real Valladolid hosted Las Palmas in 2024/25?
+CATEGORY: player_shared_first_name | TYPE: player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: ambiguous
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Juan Latasa | Juan Herzog
+
+METHOD: joint_stat
+Decision: ambiguous
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Juan Latasa | Juan Herzog
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Juan Latasa'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Juan Herzog'}]
+
+=====================================================================================
+QUERY N089: How many goals did Enzo Barrenehea score when Sevilla hosted Valencia in 2024/25?
+CATEGORY: player_typo | TYPE: player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: m:la-liga|2024|19135433|p:11140 | {'goals': 0, 'assists': 0, 'minutes': 90, 'xg': 0.0, 'xa': 0.0}
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Enzo Barrenechea | Goals: 0, Assists: 0, Minutes: 90, xG: 0.0, xA: 0.0
+Score: 0.968 | Margin: 0.968 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Enzo Barrenechea | Goals: 0, Assists: 0, Minutes: 90, xG: 0.0, xA: 0.0
+Score: 0.943 | Margin: 0.943 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 0.967741935483871, 'S': 0.967742, 'base': 0.9677, 'stat': 'goals', 'position': 'M', 'R': 0.55, 'final': 0.942677, 'candidate': 'Enzo Barrenechea'}]
+
+=====================================================================================
+QUERY N090: What were Jude Bellingam's stats when Hoffenheim hosted Borussia Dortmund in 2021/22?
+CATEGORY: player_typo | TYPE: player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: m:bundesliga|2021|18156771|p:8824 | {'goals': 0, 'assists': 0, 'minutes': 90, 'xg': 0.0, 'xa': 0.0}
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Jude Bellingham | Goals: 0, Assists: 0, Minutes: 90, xG: 0.0, xA: 0.0
+Score: 0.966 | Margin: 0.966 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Jude Bellingham | Goals: 0, Assists: 0, Minutes: 90, xG: 0.0, xA: 0.0
+Score: 0.966 | Margin: 0.966 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 0.9655172413793103, 'S': 0.965517, 'candidate': 'Jude Bellingham'}]
+
+=====================================================================================
+QUERY N091: What were Lopy's stats when Reims hosted Lille in 2022/23?
+CATEGORY: player_surname_only | TYPE: player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: m:ligue-1|2022|18538352|p:9450 | {'goals': 0, 'assists': 0, 'minutes': 20, 'xg': 0.0, 'xa': 0.0}
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Dion Lopy | Goals: 0, Assists: 0, Minutes: 20, xG: 0.0, xA: 0.0
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Dion Lopy | Goals: 0, Assists: 0, Minutes: 20, xG: 0.0, xA: 0.0
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Dion Lopy'}]
+
+=====================================================================================
+QUERY N092: What were Ceïde's stats when AC Milan hosted Sassuolo in 2023/24?
+CATEGORY: player_surname_only | TYPE: player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: m:serie-a|2023|18867486|p:10393 | {'goals': 0, 'assists': 0, 'minutes': 1, 'xg': 0.0, 'xa': 0.0}
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Emil Ceïde | Goals: 0, Assists: 0, Minutes: 1, xG: 0.0, xA: 0.0
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Emil Ceïde | Goals: 0, Assists: 0, Minutes: 1, xG: 0.0, xA: 0.0
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Emil Ceïde'}]
+
+=====================================================================================
+QUERY N093: How many minutes did Christopher Wooh play when Rennes hosted Paris Saint Germain in 2022/23?
+CATEGORY: player_exact_name | TYPE: player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: m:ligue-1|2022|18538201|p:9631 | {'goals': 0, 'assists': 0, 'minutes': 90, 'xg': 0.0, 'xa': 0.0}
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Christopher Wooh | Goals: 0, Assists: 0, Minutes: 90, xG: 0.0, xA: 0.0
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Christopher Wooh | Goals: 0, Assists: 0, Minutes: 90, xG: 0.0, xA: 0.0
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Christopher Wooh | Goals: 0, Assists: 0, Minutes: 90, xG: 0.0, xA: 0.0
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Christopher Wooh'}]
+
+=====================================================================================
+QUERY N094: How many minutes did Roberto Navrro play when Alaves hosted Mallorca in 2024/25?
+CATEGORY: player_typo | TYPE: player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: m:la-liga|2024|19135365|p:8765 | {'goals': 0, 'assists': 0, 'minutes': 71, 'xg': 0.0, 'xa': 0.0}
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Roberto Navarro | Goals: 0, Assists: 0, Minutes: 71, xG: 0.0, xA: 0.0
+Score: 0.966 | Margin: 0.966 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Roberto Navarro | Goals: 0, Assists: 0, Minutes: 71, xG: 0.0, xA: 0.0
+Score: 0.966 | Margin: 0.966 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 0.9655172413793103, 'S': 0.965517, 'candidate': 'Roberto Navarro'}]
+
+=====================================================================================
+QUERY N095: How many goals did Manuel score when Arminia Bielefeld hosted Borussia Dortmund in 2021/22?
+CATEGORY: player_shared_first_name | TYPE: player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: ambiguous
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Manuel Akanji | Manuel Prietl
+
+METHOD: joint_stat
+Decision: ambiguous
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.973 | Margin: 0.024 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Manuel Prietl | Manuel Akanji
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'M', 'R': 0.55, 'final': 0.973, 'candidate': 'Manuel Prietl'}, {'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'D', 'R': 0.15, 'final': 0.949, 'candidate': 'Manuel Akanji'}]
+
+=====================================================================================
+QUERY N096: How many goals did Yann score when Frosinone hosted Inter in 2023/24?
+CATEGORY: player_shared_first_name | TYPE: player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: ambiguous
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Yann Sommer | Yann Bisseck
+
+METHOD: joint_stat
+Decision: ambiguous
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.949 | Margin: 0.009 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Yann Bisseck | Yann Sommer
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'D', 'R': 0.15, 'final': 0.949, 'candidate': 'Yann Bisseck'}, {'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'G', 'R': 0.0, 'final': 0.94, 'candidate': 'Yann Sommer'}]
+
+=====================================================================================
+QUERY N097: How many minutes did Shandon Baptise play when Brentford hosted Southampton in 2021/22?
+CATEGORY: player_typo | TYPE: player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: m:epl|2021|18138903|p:9914 | {'goals': 0, 'assists': 0, 'minutes': 7, 'xg': 0.0, 'xa': 0.0}
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Shandon Baptiste | Goals: 0, Assists: 0, Minutes: 7, xG: 0.0, xA: 0.0
+Score: 0.968 | Margin: 0.968 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Shandon Baptiste | Goals: 0, Assists: 0, Minutes: 7, xG: 0.0, xA: 0.0
+Score: 0.968 | Margin: 0.968 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 0.967741935483871, 'S': 0.967742, 'candidate': 'Shandon Baptiste'}]
+
+=====================================================================================
+QUERY N098: What were Houssem Aouar's stats when Lyon hosted Angers in 2021/22?
+CATEGORY: player_exact_name | TYPE: player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: m:ligue-1|2021|18155947|p:5733 | {'goals': 0, 'assists': 0, 'minutes': 90, 'xg': 0.1126570031046867, 'xa': 0.1633799970149994}
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Houssem Aouar | Goals: 0, Assists: 0, Minutes: 90, xG: 0.1126570031046867, xA: 0.1633799970149994
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Houssem Aouar | Goals: 0, Assists: 0, Minutes: 90, xG: 0.1126570031046867, xA: 0.1633799970149994
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Houssem Aouar | Goals: 0, Assists: 0, Minutes: 90, xG: 0.1126570031046867, xA: 0.1633799970149994
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Houssem Aouar'}]
+
+=====================================================================================
+QUERY N099: How many goals did Ángel Correa score when Atletico Madrid hosted Almeria in 2022/23?
+CATEGORY: player_exact_name | TYPE: player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: m:la-liga|2022|18545378|p:2275 | {'goals': 0, 'assists': 1, 'minutes': 64, 'xg': 0.1369879990816116, 'xa': 0.6327279806137085}
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Ángel Correa | Goals: 0, Assists: 1, Minutes: 64, xG: 0.1369879990816116, xA: 0.6327279806137085
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Ángel Correa | Goals: 0, Assists: 1, Minutes: 64, xG: 0.1369879990816116, xA: 0.6327279806137085
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Ángel Correa | Goals: 0, Assists: 1, Minutes: 64, xG: 0.1369879990816116, xA: 0.6327279806137085
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'F', 'R': 1.0, 'final': 1.0, 'candidate': 'Ángel Correa'}]
+
+=====================================================================================
+QUERY N100: What were Tanguy Zoukrou's stats when Troyes hosted Lille in 2022/23?
+CATEGORY: player_exact_name | TYPE: player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: m:ligue-1|2022|18538393|p:9623 | {'goals': 0, 'assists': 0, 'minutes': 90, 'xg': 0.0, 'xa': 0.0}
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Tanguy Zoukrou | Goals: 0, Assists: 0, Minutes: 90, xG: 0.0, xA: 0.0
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Tanguy Zoukrou | Goals: 0, Assists: 0, Minutes: 90, xG: 0.0, xA: 0.0
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Tanguy Zoukrou | Goals: 0, Assists: 0, Minutes: 90, xG: 0.0, xA: 0.0
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Tanguy Zoukrou'}]

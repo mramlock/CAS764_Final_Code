@@ -11,9 +11,7 @@ queries over Understat data (top five European leagues, 2021/22 to 2024/25):
 
 All three methods receive exactly the same structured fields for every query.
 
-This code grew out of an earlier starter version of the project (`CAS764_resolution_starter`,
-not included here): its 9 Python files were merged into 4 modules.
-`python3 evaluate.py --preset original` reproduces the decisions of that earlier version (55/56).
+`python3 evaluate.py --preset original` reproduces the decisions of the earlier final presentation version (55/56).
 
 ## Quick start
 

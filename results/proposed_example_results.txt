@@ -1,0 +1,1604 @@
+CAS 764 | three-method comparison | 56 queries
+Config: stat_weight=0.06, stat_guard=True, club_min=0.65, surname_threshold=0.75, season_accept=0.75, season_margin=0.1, fixture_accept=0.75, fixture_margin=0.1, player_accept=0.75, player_margin=0.1, player_min_plausible=0.75, loose_league=True, scoring=weighted, name_weight=0.7, candidate_min=0.7, w_name=0.4, w_team=0.35, w_pos=0.25
+Structured query fields are supplied; natural-language parsing is not tested.
+
+=====================================================================================
+QUERY 1: How many goals and assists did Alessandro Sorrentino have for Monza in 2023/24?
+CATEGORY: season_full_player | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Alessandro Sorrentino | Monza | 2023/24 | Goals: 0, Assists: 0, Games: 7
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Alessandro Sorrentino | Monza | 2023/24 | Goals: 0, Assists: 0, Games: 7
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Alessandro Sorrentino | Monza | 2023/24 | Goals: 0, Assists: 0, Games: 7
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Alessandro Sorrentino | Monza | 2023/24 | Goals: 0, Assists: 0, Games: 7
+Score: 0.940 | Margin: 0.940 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'assists', 'position': 'G', 'R': 0.0, 'final': 0.94, 'candidate': 'Alessandro Sorrentino, Monza, 2023/24'}]
+
+=====================================================================================
+QUERY 2: What were stats for Alessndro Sorrentino for Monza in 2023/24?
+CATEGORY: season_player_typo | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Alessandro Sorrentino | Monza | 2023/24 | Goals: 0, Assists: 0, Games: 7
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Alessandro Sorrentino | Monza | 2023/24 | Goals: 0, Assists: 0, Games: 7
+Score: 0.987 | Margin: 0.987 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Alessandro Sorrentino | Monza | 2023/24 | Goals: 0, Assists: 0, Games: 7
+Score: 0.987 | Margin: 0.987 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 0.975609756097561, 'S': 0.986992, 'candidate': 'Alessandro Sorrentino, Monza, 2023/24'}]
+
+=====================================================================================
+QUERY 3: How many goals did Adam Masina score for Torino in 2024/25?
+CATEGORY: season_historical_team | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Adam Masina | Torino | 2024/25 | Goals: 1, Assists: 2, Games: 28
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Adam Masina | Torino | 2024/25 | Goals: 1, Assists: 2, Games: 28
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Adam Masina | Torino | 2024/25 | Goals: 1, Assists: 2, Games: 28
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Adam Masina | Torino | 2024/25 | Goals: 1, Assists: 2, Games: 28
+Score: 0.949 | Margin: 0.949 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'D', 'R': 0.15, 'final': 0.949, 'candidate': 'Adam Masina, Torino, 2024/25'}]
+
+=====================================================================================
+QUERY 4: How many assists did Adam Masna have for Torino in 2024/25?
+CATEGORY: season_typo_context | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Adam Masina | Torino | 2024/25 | Goals: 1, Assists: 2, Games: 28
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Adam Masina | Torino | 2024/25 | Goals: 1, Assists: 2, Games: 28
+Score: 0.975 | Margin: 0.975 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Adam Masina | Torino | 2024/25 | Goals: 1, Assists: 2, Games: 28
+Score: 0.934 | Margin: 0.934 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 0.9523809523809522, 'S': 0.974603, 'base': 0.9746, 'stat': 'assists', 'position': 'D', 'R': 0.3, 'final': 0.934127, 'candidate': 'Adam Masina, Torino, 2024/25'}]
+
+=====================================================================================
+QUERY 5: What were stats for Mateo Kovacic for Man City?
+CATEGORY: season_missing_season | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Mateo Kovacic | Manchester City | 2023/24 | Goals: 1, Assists: 0, Games: 30
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Mateo Kovacic | Manchester City | 2023/24 | Goals: 1, Assists: 0, Games: 30
+Score: 1.000 | Margin: 1.000 | Candidates: 2
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Mateo Kovacic, Manchester City, 2023/24 | Mateo Kovacic, Manchester City, 2024/25
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Mateo Kovacic, Manchester City, 2023/24'}, {'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Mateo Kovacic, Manchester City, 2024/25'}]
+
+=====================================================================================
+QUERY 6: How many goals did Gabriel score for Arsenal in 23/24?
+CATEGORY: season_shared_first_name | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Gabriel | Arsenal | 2023/24 | Goals: 3, Assists: 0, Games: 36
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 3
+Correct final decision: YES
+Clarification: Which one did you mean? Gabriel Jesus, Arsenal, 2023/24 | Gabriel, Arsenal, 2023/24 | Gabriel Martinelli, Arsenal, 2023/24
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 3
+Correct final decision: YES
+Clarification: Which one did you mean? Gabriel Jesus, Arsenal, 2023/24 | Gabriel Martinelli, Arsenal, 2023/24 | Gabriel, Arsenal, 2023/24
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'F', 'R': 1.0, 'final': 1.0, 'candidate': 'Gabriel Jesus, Arsenal, 2023/24'}, {'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'F', 'R': 1.0, 'final': 1.0, 'candidate': 'Gabriel Martinelli, Arsenal, 2023/24'}, {'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'D', 'R': 0.15, 'final': 0.949, 'candidate': 'Gabriel, Arsenal, 2023/24'}]
+
+=====================================================================================
+QUERY 7: What were stats for Alessandro Sorrentino for AC Milan in 2023/24?
+CATEGORY: season_wrong_team | TYPE: season_player
+EXPECTED DECISION: no_match
+EXPECTED ANSWER: no_match
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Alessandro Florenzi | AC Milan | 2023/24 | Goals: 1, Assists: 4, Games: 31
+Score: 0.893 | Margin: 0.893 | Candidates: 1
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+Score breakdown (top 3): []
+
+=====================================================================================
+QUERY 8: What were stats for Salah in 2023/24?
+CATEGORY: season_shared_surname | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 8
+Correct final decision: YES
+Clarification: Which one did you mean? Ibrahim Salah, Rennes, 2023/24 | Mohamed Salah, Liverpool, 2023/24
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 8
+Correct final decision: YES
+Clarification: Which one did you mean? Ibrahim Salah, Rennes, 2023/24 | Mohamed Salah, Liverpool, 2023/24
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Ibrahim Salah, Rennes, 2023/24'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Mohamed Salah, Liverpool, 2023/24'}, {'name': 0.8, 'S': 0.8, 'candidate': 'Kike Salas, Sevilla, 2023/24'}]
+
+=====================================================================================
+QUERY 9: How many goals did Martinelli score for Arsenal in 2022/23?
+CATEGORY: season_surname_context | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Gabriel Martinelli | Arsenal | 2022/23 | Goals: 15, Assists: 5, Games: 36
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Gabriel Martinelli | Arsenal | 2022/23 | Goals: 15, Assists: 5, Games: 36
+Score: 1.000 | Margin: 0.133 | Candidates: 2
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Gabriel Martinelli | Arsenal | 2022/23 | Goals: 15, Assists: 5, Games: 36
+Score: 1.000 | Margin: 0.152 | Candidates: 2
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'F', 'R': 1.0, 'final': 1.0, 'candidate': 'Gabriel Martinelli, Arsenal, 2022/23'}, {'team': 1.0, 'name': 0.75, 'S': 0.866667, 'base': 0.8667, 'stat': 'goals', 'position': 'M', 'R': 0.55, 'final': 0.847667, 'candidate': 'Martin Odegaard, Arsenal, 2022/23'}]
+
+=====================================================================================
+QUERY 10: What were stats for João Félix at Chelsea in 2022/23?
+CATEGORY: season_transfer | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: João Félix | Chelsea | 2022/23 | Goals: 4, Assists: 0, Games: 16
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: João Félix | Chelsea | 2022/23 | Goals: 4, Assists: 0, Games: 16
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: João Félix | Chelsea | 2022/23 | Goals: 4, Assists: 0, Games: 16
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: João Félix | Chelsea | 2022/23 | Goals: 4, Assists: 0, Games: 16
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'João Félix, Chelsea, 2022/23'}]
+
+=====================================================================================
+QUERY 11: How many points did Barca finish with in 22/23?
+CATEGORY: season_team_alias | TYPE: season_team
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Barcelona | 2022/23 | League position: 1, Points: 88
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Barcelona | 2022/23 | League position: 1, Points: 88
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Barcelona | 2022/23 | League position: 1, Points: 88
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Barcelona 2022/23'}]
+
+=====================================================================================
+QUERY 12: How many points did Barca earn?
+CATEGORY: season_team_missing_season | TYPE: season_team
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Barcelona | 2021/22 | League position: 2, Points: 73
+Score: 1.000 | Margin: 1.000 | Candidates: 4
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 4
+Correct final decision: YES
+Clarification: Which one did you mean? Barcelona 2021/22 | Barcelona 2022/23 | Barcelona 2023/24
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Barcelona 2021/22'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Barcelona 2022/23'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Barcelona 2023/24'}]
+
+=====================================================================================
+QUERY 13: Where did Rayo Vallecano finish in 2023/24?
+CATEGORY: season_team_standing | TYPE: season_team
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Rayo Vallecano | 2023/24 | League position: 17, Points: 38
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Rayo Vallecano | 2023/24 | League position: 17, Points: 38
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Rayo Vallecano | 2023/24 | League position: 17, Points: 38
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Rayo Vallecano | 2023/24 | League position: 17, Points: 38
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Rayo Vallecano 2023/24'}]
+
+=====================================================================================
+QUERY 14: How many points did Barca earn in 2026/27?
+CATEGORY: season_out_of_scope | TYPE: season_team
+EXPECTED DECISION: no_match
+EXPECTED ANSWER: no_match
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+Score breakdown (top 3): []
+
+=====================================================================================
+QUERY 15: Was Arsenal home or away against Man City on October 8, 2023, and what was the score?
+CATEGORY: game_score_and_venue | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Arsenal 1-0 Manchester City (2023-10-08)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Arsenal 1-0 Manchester City (2023-10-08)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Arsenal 1-0 Manchester City (2023-10-08)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Arsenal vs Manchester City (2023-10-08)'}]
+
+=====================================================================================
+QUERY 16: What was the score between Arsenal and Man City in 2023/24?
+CATEGORY: game_missing_venue | TYPE: match
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 2 candidates)
+Retrieved result: Arsenal 1-0 Manchester City (2023-10-08)
+Score: 1.000 | Margin: 1.000 | Candidates: 2
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Fixture stage: ambiguous (S=1.000, gap=0.000, 2 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Arsenal vs Manchester City (2023-10-08) | Manchester City vs Arsenal (2024-03-31)
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Arsenal vs Manchester City (2023-10-08)'}, {'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Manchester City vs Arsenal (2024-03-31)'}]
+
+=====================================================================================
+QUERY 17: How many goals did Gabriel Martinelli score when Arsenal hosted Man City in 2023/24?
+CATEGORY: game_player_goals | TYPE: player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: m:epl|2023|18841686|p:7752 | {'goals': 1, 'assists': 0, 'minutes': 43, 'xg': 0.0844095274806022, 'xa': 0.0146045852452516}
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Gabriel Martinelli | Goals: 1, Assists: 0, Minutes: 43, xG: 0.0844095274806022, xA: 0.0146045852452516
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Gabriel Martinelli | Goals: 1, Assists: 0, Minutes: 43, xG: 0.0844095274806022, xA: 0.0146045852452516
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'F', 'R': 1.0, 'final': 1.0, 'candidate': 'Gabriel Martinelli'}]
+
+=====================================================================================
+QUERY 18: How many assists did Gabriel Jesus have when Arsenal hosted Man City in 2023/24?
+CATEGORY: game_player_assists | TYPE: player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: m:epl|2023|18841686|p:5543 | {'goals': 0, 'assists': 0, 'minutes': 90, 'xg': 0.0399005860090255, 'xa': 0.0}
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Gabriel Jesus | Goals: 0, Assists: 0, Minutes: 90, xG: 0.0399005860090255, xA: 0.0
+Score: 1.000 | Margin: 0.300 | Candidates: 2
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Gabriel Jesus | Goals: 0, Assists: 0, Minutes: 90, xG: 0.0399005860090255, xA: 0.0
+Score: 0.991 | Margin: 0.991 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'assists', 'position': 'F', 'R': 0.85, 'final': 0.991, 'candidate': 'Gabriel Jesus'}]
+
+=====================================================================================
+QUERY 19: What were Gabriel's stats when Arsenal hosted Man City in 2023/24?
+CATEGORY: game_shared_first_name | TYPE: player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: ambiguous
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 3
+Correct final decision: YES
+Clarification: Which one did you mean? Gabriel Jesus | Gabriel | Gabriel Martinelli
+
+METHOD: joint_stat
+Decision: ambiguous
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 3
+Correct final decision: YES
+Clarification: Which one did you mean? Gabriel Jesus | Gabriel | Gabriel Martinelli
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Gabriel Jesus'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Gabriel'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Gabriel Martinelli'}]
+
+=====================================================================================
+QUERY 20: How many goals did Mohamed Salah score in the Arsenal–Man City match on October 8, 2023?
+CATEGORY: game_outsider | TYPE: player
+EXPECTED DECISION: no_match
+EXPECTED ANSWER: no_match
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+Score breakdown (top 3): []
+
+=====================================================================================
+QUERY 21: What was the result of Man City vs Arsenal at the Etihad in 2023/24?
+CATEGORY: game_away_score | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Manchester City 0-0 Arsenal (2024-03-31)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Manchester City 0-0 Arsenal (2024-03-31)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Manchester City 0-0 Arsenal (2024-03-31)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Manchester City vs Arsenal (2024-03-31)'}]
+
+=====================================================================================
+QUERY 22: Hoffeheim vs Borussia Dortmund at home in 2022/23
+CATEGORY: fixture_team_typo | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Hoffenheim 0-1 Borussia Dortmund (2023-02-25)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=0.974, gap=0.974, 1 candidates)
+Retrieved result: Hoffenheim 0-1 Borussia Dortmund (2023-02-25)
+Score: 0.974 | Margin: 0.974 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=0.974, gap=0.974, 1 candidates)
+Retrieved result: Hoffenheim 0-1 Borussia Dortmund (2023-02-25)
+Score: 0.974 | Margin: 0.974 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 0.9473684210526316, 'team2': 1.0, 'S': 0.973684, 'candidate': 'Hoffenheim vs Borussia Dortmund (2023-02-25)'}]
+
+=====================================================================================
+QUERY 23: Norwich vs Spurs, home, 2021/22
+CATEGORY: fixture_team_alias | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Norwich 0-5 Tottenham (2022-05-22)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Norwich 0-5 Tottenham (2022-05-22)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Norwich 0-5 Tottenham (2022-05-22)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Norwich vs Tottenham (2022-05-22)'}]
+
+=====================================================================================
+QUERY 24: Hoffenheim vs Borussia Dortmund on 2023-02-25
+CATEGORY: fixture_specific_date | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Hoffenheim 0-1 Borussia Dortmund (2023-02-25)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Hoffenheim 0-1 Borussia Dortmund (2023-02-25)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Hoffenheim 0-1 Borussia Dortmund (2023-02-25)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Hoffenheim 0-1 Borussia Dortmund (2023-02-25)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Hoffenheim vs Borussia Dortmund (2023-02-25)'}]
+
+=====================================================================================
+QUERY 25: Hoffenheim vs Borussia Dortmund on 1900-01-01
+CATEGORY: fixture_invalid_date | TYPE: match
+EXPECTED DECISION: no_match
+EXPECTED ANSWER: no_match
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+Score breakdown (top 3): []
+
+=====================================================================================
+QUERY 26: Hoffenheim vs Borussia Dortmund, which game?
+CATEGORY: fixture_missing_season | TYPE: match
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=0.000, 8 candidates)
+Retrieved result: Borussia Dortmund 3-2 Hoffenheim (2021-08-27)
+Score: 1.000 | Margin: 0.000 | Candidates: 8
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 8 candidates)
+Retrieved result: Borussia Dortmund 3-2 Hoffenheim (2021-08-27)
+Score: 1.000 | Margin: 1.000 | Candidates: 8
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Fixture stage: ambiguous (S=1.000, gap=0.000, 8 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 8
+Correct final decision: YES
+Clarification: Which one did you mean? Borussia Dortmund vs Hoffenheim (2021-08-27) | Hoffenheim vs Borussia Dortmund (2022-01-22) | Borussia Dortmund vs Hoffenheim (2022-09-02)
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Borussia Dortmund vs Hoffenheim (2021-08-27)'}, {'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Hoffenheim vs Borussia Dortmund (2022-01-22)'}, {'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Borussia Dortmund vs Hoffenheim (2022-09-02)'}]
+
+=====================================================================================
+QUERY 27: Hoffenheim vs Borussia Dortmund, Champions League 2022/23
+CATEGORY: fixture_wrong_competition | TYPE: match
+EXPECTED DECISION: no_match
+EXPECTED ANSWER: no_match
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: no_match
+Fixture stage: no_match (S=0.000, gap=0.000, 0 candidates)
+Unresolved stage: fixture
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+Score breakdown (top 3): []
+
+=====================================================================================
+QUERY 28: What were the stats for Fedeico Dimarco when Inter hosted Spezia in 2022/23?
+CATEGORY: player_name_typo | TYPE: player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: m:serie-a|2022|18546157|p:1324 | {'goals': 0, 'assists': 0, 'minutes': 68, 'xg': 0.0743841975927352, 'xa': 0.0251051001250743}
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Federico Dimarco | Goals: 0, Assists: 0, Minutes: 68, xG: 0.0743841975927352, xA: 0.0251051001250743
+Score: 0.968 | Margin: 0.968 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Federico Dimarco | Goals: 0, Assists: 0, Minutes: 68, xG: 0.0743841975927352, xA: 0.0251051001250743
+Score: 0.968 | Margin: 0.968 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 0.967741935483871, 'S': 0.967742, 'candidate': 'Federico Dimarco'}]
+
+=====================================================================================
+QUERY 29: How many goals did Dimarco score when Inter hosted Spezia in 2022/23?
+CATEGORY: player_unique_surname | TYPE: player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: m:serie-a|2022|18546157|p:1324 | {'goals': 0, 'assists': 0, 'minutes': 68, 'xg': 0.0743841975927352, 'xa': 0.0251051001250743}
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Federico Dimarco | Goals: 0, Assists: 0, Minutes: 68, xG: 0.0743841975927352, xA: 0.0251051001250743
+Score: 1.000 | Margin: 0.286 | Candidates: 2
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Federico Dimarco | Goals: 0, Assists: 0, Minutes: 68, xG: 0.0743841975927352, xA: 0.0251051001250743
+Score: 0.949 | Margin: 0.245 | Candidates: 2
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'D', 'R': 0.15, 'final': 0.949, 'candidate': 'Federico Dimarco'}, {'name': 0.7142857142857143, 'S': 0.714286, 'base': 0.7143, 'stat': 'goals', 'position': 'M', 'R': 0.55, 'final': 0.704429, 'candidate': 'Marcelo Brozovic'}]
+
+=====================================================================================
+QUERY 30: What were the stats for Alex when Athletic Club hosted Valencia in 2021/22?
+CATEGORY: player_shared_first_name | TYPE: player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: ambiguous
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Alex Berenguer | Alex Petxarromán
+
+METHOD: joint_stat
+Decision: ambiguous
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Unresolved stage: player
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Alex Berenguer | Alex Petxarromán
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Alex Berenguer'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Alex Petxarromán'}]
+
+=====================================================================================
+QUERY 31: What were Adam Masina’s goals for Watford in 2021/22?
+CATEGORY: season_player | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Adam Masina | Watford | 2021/22 | Goals: 0, Assists: 1, Games: 15
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Adam Masina | Watford | 2021/22 | Goals: 0, Assists: 1, Games: 15
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Adam Masina | Watford | 2021/22 | Goals: 0, Assists: 1, Games: 15
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Adam Masina | Watford | 2021/22 | Goals: 0, Assists: 1, Games: 15
+Score: 0.949 | Margin: 0.949 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'D', 'R': 0.15, 'final': 0.949, 'candidate': 'Adam Masina, Watford, 2021/22'}]
+
+=====================================================================================
+QUERY 32: How many assists did Adam Masna record for Watford in 2021/22?
+CATEGORY: season_player_typo | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Adam Masina | Watford | 2021/22 | Goals: 0, Assists: 1, Games: 15
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Adam Masina | Watford | 2021/22 | Goals: 0, Assists: 1, Games: 15
+Score: 0.975 | Margin: 0.975 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Adam Masina | Watford | 2021/22 | Goals: 0, Assists: 1, Games: 15
+Score: 0.934 | Margin: 0.934 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 0.9523809523809522, 'S': 0.974603, 'base': 0.9746, 'stat': 'assists', 'position': 'D', 'R': 0.3, 'final': 0.934127, 'candidate': 'Adam Masina, Watford, 2021/22'}]
+
+=====================================================================================
+QUERY 33: How many goals did Gabriel Jesus score for Arsenal in 2022/23?
+CATEGORY: season_player | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Gabriel Jesus | Arsenal | 2022/23 | Goals: 11, Assists: 6, Games: 26
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Gabriel Jesus | Arsenal | 2022/23 | Goals: 11, Assists: 6, Games: 26
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Gabriel Jesus | Arsenal | 2022/23 | Goals: 11, Assists: 6, Games: 26
+Score: 1.000 | Margin: 0.160 | Candidates: 2
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Gabriel Jesus | Arsenal | 2022/23 | Goals: 11, Assists: 6, Games: 26
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'F', 'R': 1.0, 'final': 1.0, 'candidate': 'Gabriel Jesus, Arsenal, 2022/23'}]
+
+=====================================================================================
+QUERY 34: How many goals did Gabriel Martinelli score for Arsenal in 2021/22?
+CATEGORY: season_player | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Gabriel Martinelli | Arsenal | 2021/22 | Goals: 6, Assists: 6, Games: 29
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Gabriel Martinelli | Arsenal | 2021/22 | Goals: 6, Assists: 6, Games: 29
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Gabriel Martinelli | Arsenal | 2021/22 | Goals: 6, Assists: 6, Games: 29
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Gabriel Martinelli | Arsenal | 2021/22 | Goals: 6, Assists: 6, Games: 29
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'F', 'R': 1.0, 'final': 1.0, 'candidate': 'Gabriel Martinelli, Arsenal, 2021/22'}]
+
+=====================================================================================
+QUERY 35: How many assists did Alessandro Florenzi provide for AC Milan in 2023/24?
+CATEGORY: season_player | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Alessandro Florenzi | AC Milan | 2023/24 | Goals: 1, Assists: 4, Games: 31
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Alessandro Florenzi | AC Milan | 2023/24 | Goals: 1, Assists: 4, Games: 31
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Alessandro Florenzi | AC Milan | 2023/24 | Goals: 1, Assists: 4, Games: 31
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Alessandro Florenzi | AC Milan | 2023/24 | Goals: 1, Assists: 4, Games: 31
+Score: 0.958 | Margin: 0.958 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'assists', 'position': 'D', 'R': 0.3, 'final': 0.958, 'candidate': 'Alessandro Florenzi, AC Milan, 2023/24'}]
+
+=====================================================================================
+QUERY 36: How many games did Alessandro Florenzi play for AC Milan in 2021/22?
+CATEGORY: season_player | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Alessandro Florenzi | AC Milan | 2021/22 | Goals: 2, Assists: 0, Games: 24
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Alessandro Florenzi | AC Milan | 2021/22 | Goals: 2, Assists: 0, Games: 24
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Alessandro Florenzi | AC Milan | 2021/22 | Goals: 2, Assists: 0, Games: 24
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Alessandro Florenzi | AC Milan | 2021/22 | Goals: 2, Assists: 0, Games: 24
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Alessandro Florenzi, AC Milan, 2021/22'}]
+
+=====================================================================================
+QUERY 37: How many goals did Ibrahim Salah score for Rennes in 2023/24?
+CATEGORY: season_player | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Ibrahim Salah | Rennes | 2023/24 | Goals: 4, Assists: 1, Games: 23
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Ibrahim Salah | Rennes | 2023/24 | Goals: 4, Assists: 1, Games: 23
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Ibrahim Salah | Rennes | 2023/24 | Goals: 4, Assists: 1, Games: 23
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Ibrahim Salah | Rennes | 2023/24 | Goals: 4, Assists: 1, Games: 23
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'position': 'F', 'R': 1.0, 'final': 1.0, 'candidate': 'Ibrahim Salah, Rennes, 2023/24'}]
+
+=====================================================================================
+QUERY 38: How many appearances did Ibrahim Salah make for Rennes in 2022/23?
+CATEGORY: season_player | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Ibrahim Salah | Rennes | 2022/23 | Goals: 0, Assists: 0, Games: 13
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Ibrahim Salah | Rennes | 2022/23 | Goals: 0, Assists: 0, Games: 13
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Ibrahim Salah | Rennes | 2022/23 | Goals: 0, Assists: 0, Games: 13
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Ibrahim Salah | Rennes | 2022/23 | Goals: 0, Assists: 0, Games: 13
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Ibrahim Salah, Rennes, 2022/23'}]
+
+=====================================================================================
+QUERY 39: What were Gabriel Barès’s stats for Montpellier in 2024/25?
+CATEGORY: season_player | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Gabriel Barès | Montpellier | 2024/25 | Goals: 0, Assists: 0, Games: 6
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Gabriel Barès | Montpellier | 2024/25 | Goals: 0, Assists: 0, Games: 6
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Gabriel Barès | Montpellier | 2024/25 | Goals: 0, Assists: 0, Games: 6
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Gabriel Barès | Montpellier | 2024/25 | Goals: 0, Assists: 0, Games: 6
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Gabriel Barès, Montpellier, 2024/25'}]
+
+=====================================================================================
+QUERY 40: How many games did Tomasso Martinelli play for Fiorentina in 2023/24?
+CATEGORY: season_player | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Tomasso Martinelli | Fiorentina | 2023/24 | Goals: 0, Assists: 0, Games: 1
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Tomasso Martinelli | Fiorentina | 2023/24 | Goals: 0, Assists: 0, Games: 1
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Tomasso Martinelli | Fiorentina | 2023/24 | Goals: 0, Assists: 0, Games: 1
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Tomasso Martinelli | Fiorentina | 2023/24 | Goals: 0, Assists: 0, Games: 1
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Tomasso Martinelli, Fiorentina, 2023/24'}]
+
+=====================================================================================
+QUERY 41: How many league points did Barcelona collect in 2021/22?
+CATEGORY: season_team | TYPE: season_team
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Barcelona | 2021/22 | League position: 2, Points: 73
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Barcelona | 2021/22 | League position: 2, Points: 73
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Barcelona | 2021/22 | League position: 2, Points: 73
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Barcelona | 2021/22 | League position: 2, Points: 73
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Barcelona 2021/22'}]
+
+=====================================================================================
+QUERY 42: Where did Rayo Vallecano finish in the 2021/22 league table?
+CATEGORY: season_team | TYPE: season_team
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Rayo Vallecano | 2021/22 | League position: 13, Points: 42
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Rayo Vallecano | 2021/22 | League position: 13, Points: 42
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Rayo Vallecano | 2021/22 | League position: 13, Points: 42
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Rayo Vallecano | 2021/22 | League position: 13, Points: 42
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Rayo Vallecano 2021/22'}]
+
+=====================================================================================
+QUERY 43: What was the score when Manchester City visited Arsenal on 2023-10-08?
+CATEGORY: match | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Arsenal 1-0 Manchester City (2023-10-08)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Arsenal 1-0 Manchester City (2023-10-08)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Arsenal 1-0 Manchester City (2023-10-08)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Arsenal 1-0 Manchester City (2023-10-08)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Arsenal vs Manchester City (2023-10-08)'}]
+
+=====================================================================================
+QUERY 44: What was the score when Manchester City hosted Arsenal on 2024-03-31?
+CATEGORY: match | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Manchester City 0-0 Arsenal (2024-03-31)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Manchester City 0-0 Arsenal (2024-03-31)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Manchester City 0-0 Arsenal (2024-03-31)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Manchester City 0-0 Arsenal (2024-03-31)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Manchester City vs Arsenal (2024-03-31)'}]
+
+=====================================================================================
+QUERY 45: What was the score when Tottenham hosted Norwich on 2021-12-05?
+CATEGORY: match | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Tottenham 3-0 Norwich (2021-12-05)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Tottenham 3-0 Norwich (2021-12-05)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Tottenham 3-0 Norwich (2021-12-05)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Tottenham 3-0 Norwich (2021-12-05)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Tottenham vs Norwich (2021-12-05)'}]
+
+=====================================================================================
+QUERY 46: What was the result when Hoffenheim hosted Borussia Dortmund on 2022-01-22?
+CATEGORY: match | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Hoffenheim 2-3 Borussia Dortmund (2022-01-22)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Hoffenheim 2-3 Borussia Dortmund (2022-01-22)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Hoffenheim 2-3 Borussia Dortmund (2022-01-22)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Hoffenheim 2-3 Borussia Dortmund (2022-01-22)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Hoffenheim vs Borussia Dortmund (2022-01-22)'}]
+
+=====================================================================================
+QUERY 47: What was the score when Manchester City hosted Arsenal on 2021-08-28?
+CATEGORY: match | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Manchester City 5-0 Arsenal (2021-08-28)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Manchester City 5-0 Arsenal (2021-08-28)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Manchester City 5-0 Arsenal (2021-08-28)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Manchester City 5-0 Arsenal (2021-08-28)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Manchester City vs Arsenal (2021-08-28)'}]
+
+=====================================================================================
+QUERY 48: What happened when Borussia Dortmund hosted Hoffenheim on 2021-08-27?
+CATEGORY: match | TYPE: match
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Borussia Dortmund 3-2 Hoffenheim (2021-08-27)
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Borussia Dortmund 3-2 Hoffenheim (2021-08-27)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Borussia Dortmund 3-2 Hoffenheim (2021-08-27)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: resolved
+Fixture stage: resolved (S=1.000, gap=1.000, 1 candidates)
+Retrieved result: Borussia Dortmund 3-2 Hoffenheim (2021-08-27)
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team1': 1.0, 'team2': 1.0, 'S': 1.0, 'candidate': 'Borussia Dortmund vs Hoffenheim (2021-08-27)'}]
+
+=====================================================================================
+QUERY 49: How many assists did Gabriel have for Arsenal in 2023/24?
+CATEGORY: season_player | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Gabriel | Arsenal | 2023/24 | Goals: 3, Assists: 0, Games: 36
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 3
+Correct final decision: YES
+Clarification: Which one did you mean? Gabriel Jesus, Arsenal, 2023/24 | Gabriel, Arsenal, 2023/24 | Gabriel Martinelli, Arsenal, 2023/24
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.991 | Margin: 0.000 | Candidates: 3
+Correct final decision: YES
+Clarification: Which one did you mean? Gabriel Jesus, Arsenal, 2023/24 | Gabriel Martinelli, Arsenal, 2023/24 | Gabriel, Arsenal, 2023/24
+Score breakdown (top 3): [{'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'assists', 'position': 'F', 'R': 0.85, 'final': 0.991, 'candidate': 'Gabriel Jesus, Arsenal, 2023/24'}, {'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'assists', 'position': 'F', 'R': 0.85, 'final': 0.991, 'candidate': 'Gabriel Martinelli, Arsenal, 2023/24'}, {'team': 1.0, 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'assists', 'position': 'D', 'R': 0.3, 'final': 0.958, 'candidate': 'Gabriel, Arsenal, 2023/24'}]
+
+=====================================================================================
+QUERY 50: How many points did Rayo Vallecano earn?
+CATEGORY: season_team_missing_season | TYPE: season_team
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: resolved
+Retrieved result: Rayo Vallecano | 2021/22 | League position: 13, Points: 42
+Score: 1.000 | Margin: 0.000 | Candidates: 4
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: resolved
+Retrieved result: Rayo Vallecano | 2021/22 | League position: 13, Points: 42
+Score: 1.000 | Margin: 1.000 | Candidates: 4
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 4
+Correct final decision: YES
+Clarification: Which one did you mean? Rayo Vallecano 2021/22 | Rayo Vallecano 2022/23 | Rayo Vallecano 2023/24
+Score breakdown (top 3): [{'name': 1.0, 'S': 1.0, 'candidate': 'Rayo Vallecano 2021/22'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Rayo Vallecano 2022/23'}, {'name': 1.0, 'S': 1.0, 'candidate': 'Rayo Vallecano 2023/24'}]
+
+=====================================================================================
+QUERY 51: What were defender Gabriel's stats for Arsenal in 2023/24?
+CATEGORY: context_position_semantics | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Gabriel | Arsenal | 2023/24 | Goals: 3, Assists: 0, Games: 36
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Gabriel | Arsenal | 2023/24 | Goals: 3, Assists: 0, Games: 36
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'position': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Gabriel, Arsenal, 2023/24'}]
+
+=====================================================================================
+QUERY 52: How many goals did forward Gabriel score for Arsenal in 2021/22?
+CATEGORY: context_position_semantics | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Gabriel Martinelli | Arsenal | 2021/22 | Goals: 6, Assists: 6, Games: 29
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Gabriel Martinelli | Arsenal | 2021/22 | Goals: 6, Assists: 6, Games: 29
+Score: 1.000 | Margin: 1.000 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'position': 'F', 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'R': 1.0, 'final': 1.0, 'candidate': 'Gabriel Martinelli, Arsenal, 2021/22'}]
+
+=====================================================================================
+QUERY 53: How many goals did Arsenal's forward Gabriel score in 2022/23?
+CATEGORY: context_position_semantics | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Gabriel Jesus, Arsenal, 2022/23 | Gabriel Martinelli, Arsenal, 2022/23
+Score breakdown (top 3): [{'team': 1.0, 'position': 'F', 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'R': 1.0, 'final': 1.0, 'candidate': 'Gabriel Jesus, Arsenal, 2022/23'}, {'team': 1.0, 'position': 'F', 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'R': 1.0, 'final': 1.0, 'candidate': 'Gabriel Martinelli, Arsenal, 2022/23'}]
+
+=====================================================================================
+QUERY 54: How many appearances did Arsenal's goalkeeper Gabriel make in 2023/24?
+CATEGORY: context_position_semantics | TYPE: season_player
+EXPECTED DECISION: no_match
+EXPECTED ANSWER: no_match
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+
+METHOD: joint_stat
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: YES
+Score breakdown (top 3): []
+
+=====================================================================================
+QUERY 55: How many goals did Arsenal defender Gabriel score in 2022/23?
+CATEGORY: context_position_semantics | TYPE: season_player
+EXPECTED DECISION: resolved
+EXPECTED ANSWER: Gabriel | Arsenal | 2022/23 | Goals: 3, Assists: 0, Games: 38
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: resolved
+Retrieved result: Gabriel | Arsenal | 2022/23 | Goals: 3, Assists: 0, Games: 38
+Score: 0.949 | Margin: 0.949 | Candidates: 1
+Correct final decision: YES
+Score breakdown (top 3): [{'team': 1.0, 'position': 'D', 'name': 1.0, 'S': 1.0, 'base': 1.0, 'stat': 'goals', 'R': 0.15, 'final': 0.949, 'candidate': 'Gabriel, Arsenal, 2022/23'}]
+
+=====================================================================================
+QUERY 56: What were Arsenal forward Gabriel's stats in 2023/24?
+CATEGORY: context_position_semantics | TYPE: season_player
+EXPECTED DECISION: ambiguous
+EXPECTED ANSWER: ambiguous
+-------------------------------------------------------------------------------------
+
+METHOD: exact_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: fuzzy_all_fields
+Decision: no_match
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 0.000 | Margin: 0.000 | Candidates: 0
+Correct final decision: NO
+
+METHOD: joint_stat
+Decision: ambiguous
+Unresolved stage: entity
+Retrieved result: No automatic answer
+Score: 1.000 | Margin: 0.000 | Candidates: 2
+Correct final decision: YES
+Clarification: Which one did you mean? Gabriel Jesus, Arsenal, 2023/24 | Gabriel Martinelli, Arsenal, 2023/24
+Score breakdown (top 3): [{'team': 1.0, 'position': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Gabriel Jesus, Arsenal, 2023/24'}, {'team': 1.0, 'position': 1.0, 'name': 1.0, 'S': 1.0, 'candidate': 'Gabriel Martinelli, Arsenal, 2023/24'}]

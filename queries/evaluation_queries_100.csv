@@ -1,0 +1,101 @@
+query_id,category,difficulty,task,query,player,team,team1,team2,season,date,venue,league,position,expected_decision,expected_stage,gold_player,gold_team,gold_season,gold_home,gold_away,gold_date,gold_league
+N001,season_exact_name,easy,season_player,How many games did Robert Skov play for Union Berlin in 2024/25?,Robert Skov,Union Berlin,,,2024/25,,,,,resolved,entity,Robert Skov,Union Berlin,2024/25,,,,
+N002,season_exact_name,easy,season_player,How many goals did Jiri Pavlenka score for Werder Bremen in 2023/24?,Jiri Pavlenka,Werder Bremen,,,2023/24,,,,,resolved,entity,Jiri Pavlenka,Werder Bremen,2023/24,,,,
+N003,season_exact_name,easy,season_player,How many goals did Oier Zarraga score for Athletic Club in 2021/22?,Oier Zarraga,Athletic Club,,,2021/22,,,,,resolved,entity,Oier Zarraga,Athletic Club,2021/22,,,,
+N004,season_exact_name,easy,season_player,How many games did Kevin Spadanuda play for Ajaccio in 2022/23?,Kevin Spadanuda,Ajaccio,,,2022/23,,,,,resolved,entity,Kevin Spadanuda,Ajaccio,2022/23,,,,
+N005,season_typo,medium,season_player,How many games did Theo Hrnández play for AC Milan in 2022/23?,Theo Hrnández,AC Milan,,,2022/23,,,,,resolved,entity,Theo Hernández,AC Milan,2022/23,,,,
+N006,season_typo,medium,season_player,How many games did Fabien Lmoine play for Lorient in 2021/22?,Fabien Lmoine,Lorient,,,2021/22,,,,,resolved,entity,Fabien Lemoine,Lorient,2021/22,,,,
+N007,season_typo,medium,season_player,How many assists did Eric Junior Dina Ebibe have for Paris Saint Germain in 2021/22?,Eric Junior Dina Ebibe,Paris Saint Germain,,,2021/22,,,,,resolved,entity,Eric Junior Dina Ebimbe,Paris Saint Germain,2021/22,,,,
+N008,season_typo,medium,season_player,How many assists did Javier Guera have for Valencia in 2022/23?,Javier Guera,Valencia,,,2022/23,,,,,resolved,entity,Javier Guerra,Valencia,2022/23,,,,
+N009,season_typo,medium,season_player,How many games did Giuseppe Pezzela play for Atalanta in 2021/22?,Giuseppe Pezzela,Atalanta,,,2021/22,,,,,resolved,entity,Giuseppe Pezzella,Atalanta,2021/22,,,,
+N010,season_typo,medium,season_player,How many games did Victor Osimen play for Napoli in 2023/24?,Victor Osimen,Napoli,,,2023/24,,,,,resolved,entity,Victor Osimhen,Napoli,2023/24,,,,
+N011,season_surname_only,medium,season_player,What were Alti's stats for Leganes in 2024/25?,Alti,Leganes,,,2024/25,,,,,resolved,entity,Adrià Alti,Leganes,2024/25,,,,
+N012,season_surname_only,medium,season_player,"How many games did McAtee play for Manchester City,Sheffield United in 2023/24?",McAtee,"Manchester City,Sheffield United",,,2023/24,,,,,resolved,entity,James McAtee,"Manchester City,Sheffield United",2023/24,,,,
+N013,season_surname_only,medium,season_player,How many goals did Aina score for Nottingham Forest in 2024/25?,Aina,Nottingham Forest,,,2024/25,,,,,resolved,entity,Ola Aina,Nottingham Forest,2024/25,,,,
+N014,season_surname_only,medium,season_player,How many games did Fiorillo play for Salernitana in 2021/22?,Fiorillo,Salernitana,,,2021/22,,,,,resolved,entity,Vincenzo Fiorillo,Salernitana,2021/22,,,,
+N015,season_surname_only,medium,season_player,How many games did Mateta play for Crystal Palace in 2024/25?,Mateta,Crystal Palace,,,2024/25,,,,,resolved,entity,Jean-Philippe Mateta,Crystal Palace,2024/25,,,,
+N016,season_no_accents,easy,season_player,How many goals did Alex Baena score for Villarreal in 2023/24?,Alex Baena,Villarreal,,,2023/24,,,,,resolved,entity,Álex Baena,Villarreal,2023/24,,,,
+N017,season_no_accents,easy,season_player,How many assists did Agustin Alvarez Martinez have for Sassuolo in 2022/23?,Agustin Alvarez Martinez,Sassuolo,,,2022/23,,,,,resolved,entity,Agustín Álvarez Martínez,Sassuolo,2022/23,,,,
+N018,season_no_accents,easy,season_player,What were Guela Doue's stats for Rennes in 2023/24?,Guela Doue,Rennes,,,2023/24,,,,,resolved,entity,Guela Doué,Rennes,2023/24,,,,
+N019,season_shared_first_name,hard,season_player,How many goals did Giacomo score for Sassuolo in 2021/22?,Giacomo,Sassuolo,,,2021/22,,,,,ambiguous,entity,,,,,,,
+N020,season_position_still_ambiguous,hard,season_player,How many goals did midfielder Iván score for Cadiz in 2021/22?,Iván,Cadiz,,,2021/22,,,,midfielder,ambiguous,entity,,,,,,,
+N021,season_position_disambiguates,hard,season_player,What were forward Giovanni's stats for Napoli in 2024/25?,Giovanni,Napoli,,,2024/25,,,,forward,resolved,entity,Giovanni Simeone,Napoli,2024/25,,,,
+N022,season_position_disambiguates,hard,season_player,What were defender Juan's stats for Osasuna in 2021/22?,Juan,Osasuna,,,2021/22,,,,defender,resolved,entity,Juan Cruz,Osasuna,2021/22,,,,
+N023,season_shared_first_name,hard,season_player,What were Alessandro's stats for Torino in 2023/24?,Alessandro,Torino,,,2023/24,,,,,ambiguous,entity,,,,,,,
+N024,season_position_still_ambiguous,hard,season_player,How many goals did defender Álex score for Las Palmas in 2024/25?,Álex,Las Palmas,,,2024/25,,,,defender,ambiguous,entity,,,,,,,
+N025,season_shared_first_name,hard,season_player,How many games did Antonio play for Salernitana in 2022/23?,Antonio,Salernitana,,,2022/23,,,,,ambiguous,entity,,,,,,,
+N026,season_position_disambiguates,hard,season_player,What were defender Alessandro's stats for Cagliari in 2023/24?,Alessandro,Cagliari,,,2023/24,,,,defender,resolved,entity,Alessandro Di Pardo,Cagliari,2023/24,,,,
+N027,season_position_disambiguates,hard,season_player,What were defender Unai's stats for Athletic Club in 2021/22?,Unai,Athletic Club,,,2021/22,,,,defender,resolved,entity,Unai Núñez,Athletic Club,2021/22,,,,
+N028,season_position_still_ambiguous,hard,season_player,How many goals did midfielder Marc score for Barcelona in 2024/25?,Marc,Barcelona,,,2024/25,,,,midfielder,ambiguous,entity,,,,,,,
+N029,season_position_disambiguates,hard,season_player,What were goalkeeper Luis's stats for Almeria in 2023/24?,Luis,Almeria,,,2023/24,,,,goalkeeper,resolved,entity,Luís Maximiano,Almeria,2023/24,,,,
+N030,season_shared_first_name,hard,season_player,What were Christian's stats for Brentford in 2021/22?,Christian,Brentford,,,2021/22,,,,,ambiguous,entity,,,,,,,
+N031,season_shared_first_name,hard,season_player,How many assists did Óscar have for Rayo Vallecano in 2024/25?,Óscar,Rayo Vallecano,,,2024/25,,,,,ambiguous,entity,,,,,,,
+N032,season_missing_season,medium,season_player,What were Arnau Puigmal's stats for Almeria?,Arnau Puigmal,Almeria,,,,,,,,ambiguous,entity,,,,,,,
+N033,season_missing_season,medium,season_player,How many games did Marcus Coco play for Nantes?,Marcus Coco,Nantes,,,,,,,,ambiguous,entity,,,,,,,
+N034,season_missing_season,medium,season_player,How many goals did Joe Ayodele-Aribo score for Southampton?,Joe Ayodele-Aribo,Southampton,,,,,,,,ambiguous,entity,,,,,,,
+N035,season_transfer_team_pins_season,medium,season_player,How many games did Ross Barkley play for Chelsea?,Ross Barkley,Chelsea,,,,,,,,resolved,entity,Ross Barkley,Chelsea,2021/22,,,,
+N036,season_transfer_team_pins_season,medium,season_player,"What were Brennan Johnson's stats for Nottingham Forest,Tottenham?",Brennan Johnson,"Nottingham Forest,Tottenham",,,,,,,,resolved,entity,Brennan Johnson,"Nottingham Forest,Tottenham",2023/24,,,,
+N037,season_transfer_team_pins_season,medium,season_player,"What were Riccardo Sottil's stats for AC Milan,Fiorentina?",Riccardo Sottil,"AC Milan,Fiorentina",,,,,,,,resolved,entity,Riccardo Sottil,"AC Milan,Fiorentina",2024/25,,,,
+N038,season_wrong_team,hard,season_player,"How many games did Opa Nguette play for Brest,Lyon in 2021/22?",Opa Nguette,"Brest,Lyon",,,2021/22,,,,,no_match,entity,,,,,,,
+N039,season_wrong_team,hard,season_player,"How many assists did Moisés Caicedo have for Aston Villa,Manchester United in 2024/25?",Moisés Caicedo,"Aston Villa,Manchester United",,,2024/25,,,,,no_match,entity,,,,,,,
+N040,season_wrong_team,hard,season_player,"What were Hennes Behrens's stats for Bayern Munich,Mainz 05 in 2024/25?",Hennes Behrens,"Bayern Munich,Mainz 05",,,2024/25,,,,,no_match,entity,,,,,,,
+N041,season_double_typo,hard,season_player,How many assists did Tasos Duvkas have for Como in 2024/25?,Tasos Duvkas,Como,,,2024/25,,,,,resolved,entity,Tasos Douvikas,Como,2024/25,,,,
+N042,season_double_typo,hard,season_player,How many assists did Matìas Soulè Mavno have for Roma in 2024/25?,Matìas Soulè Mavno,Roma,,,2024/25,,,,,resolved,entity,Matìas Soulè Malvano,Roma,2024/25,,,,
+N043,season_double_typo,hard,season_player,What were Adam Lllaa's stats for Brighton in 2023/24?,Adam Lllaa,Brighton,,,2023/24,,,,,resolved,entity,Adam Lallana,Brighton,2023/24,,,,
+N044,season_transposed_letters,medium,season_player,How many games did Simone Scufeft play for Cagliari in 2023/24?,Simone Scufeft,Cagliari,,,2023/24,,,,,resolved,entity,Simone Scuffet,Cagliari,2023/24,,,,
+N045,season_transposed_letters,medium,season_player,"How many goals did Keven Schlotetrbeck score for Bochum,Freiburg in 2022/23?",Keven Schlotetrbeck,"Bochum,Freiburg",,,2022/23,,,,,resolved,entity,Keven Schlotterbeck,"Bochum,Freiburg",2022/23,,,,
+N046,season_no_team,hard,season_player,How many goals did Enric Franquesa score in 2021/22?,Enric Franquesa,,,,2021/22,,,,,resolved,entity,Enric Franquesa,Levante,2021/22,,,,
+N047,season_no_team,hard,season_player,How many goals did Ciro Immobile score in 2023/24?,Ciro Immobile,,,,2023/24,,,,,resolved,entity,Ciro Immobile,Lazio,2023/24,,,,
+N048,season_first_name_no_team,hard,season_player,How many goals did Jérôme score in 2021/22?,Jérôme,,,,2021/22,,,,,ambiguous,entity,,,,,,,
+N049,season_typo_with_shared_first_name,hard,season_player,What were Hugo Álvaez's stats for Celta Vigo in 2023/24?,Hugo Álvaez,Celta Vigo,,,2023/24,,,,,resolved,entity,Hugo Álvarez,Celta Vigo,2023/24,,,,
+N050,season_typo_with_shared_first_name,hard,season_player,How many goals did Oliver Nowood score for Sheffield United in 2023/24?,Oliver Nowood,Sheffield United,,,2023/24,,,,,resolved,entity,Oliver Norwood,Sheffield United,2023/24,,,,
+N051,team_alias,easy,season_team,How many points did Man Utd finish with in 2023/24?,,Man Utd,,,2023/24,,,,,resolved,entity,,Manchester United,2023/24,,,,
+N052,team_alias,easy,season_team,How many points did Inter Milan finish with in 2024/25?,,Inter Milan,,,2024/25,,,,,resolved,entity,,Inter,2024/25,,,,
+N053,team_alias,easy,season_team,How many points did PSG finish with in 2024/25?,,PSG,,,2024/25,,,,,resolved,entity,,Paris Saint Germain,2024/25,,,,
+N054,team_alias,easy,season_team,How many points did Spurs finish with in 2021/22?,,Spurs,,,2021/22,,,,,resolved,entity,,Tottenham,2021/22,,,,
+N055,team_typo,medium,season_team,Where did Juvetus finish in the league in 2024/25?,,Juvetus,,,2024/25,,,,,resolved,entity,,Juventus,2024/25,,,,
+N056,team_typo,medium,season_team,Where did Veneia finish in the league in 2021/22?,,Veneia,,,2021/22,,,,,resolved,entity,,Venezia,2021/22,,,,
+N057,team_typo,medium,season_team,Where did Salerntana finish in the league in 2021/22?,,Salerntana,,,2021/22,,,,,resolved,entity,,Salernitana,2021/22,,,,
+N058,team_season_format,easy,season_team,How many points did Athletic Club get in 22/23?,,Athletic Club,,,2022/23,,,,,resolved,entity,,Athletic Club,2022/23,,,,
+N059,team_season_format,easy,season_team,How many points did Manchester City get in 2023-24?,,Manchester City,,,2023/24,,,,,resolved,entity,,Manchester City,2023/24,,,,
+N060,team_missing_season,medium,season_team,How many points did Sevilla earn?,,Sevilla,,,,,,,,ambiguous,entity,,,,,,,
+N061,team_missing_season,medium,season_team,How many points did Mallorca earn?,,Mallorca,,,,,,,,ambiguous,entity,,,,,,,
+N062,team_missing_season,medium,season_team,How many points did Eintracht Frankfurt earn?,,Eintracht Frankfurt,,,,,,,,ambiguous,entity,,,,,,,
+N063,team_missing_season,medium,season_team,How many points did Bayer Leverkusen earn?,,Bayer Leverkusen,,,,,,,,ambiguous,entity,,,,,,,
+N064,team_out_of_scope,easy,season_team,How many points did Real Sociedad earn in 2025/26?,,Real Sociedad,,,2025/26,,,,,no_match,entity,,,,,,,
+N065,team_out_of_scope,easy,season_team,How many points did Celta Vigo earn in 2019/20?,,Celta Vigo,,,2019/20,,,,,no_match,entity,,,,,,,
+N066,fixture_by_date,easy,match,What was the score when VfB Stuttgart hosted Freiburg on 2023-09-02?,,,VfB Stuttgart,Freiburg,,2023-09-02,home,Bundesliga,,resolved,fixture,,,,VfB Stuttgart,Freiburg,2023-09-02,Bundesliga
+N067,fixture_by_date,easy,match,What was the score when Lazio hosted Como on 2025-01-10?,,,Lazio,Como,,2025-01-10,home,Serie_A,,resolved,fixture,,,,Lazio,Como,2025-01-10,Serie_A
+N068,fixture_by_date,easy,match,What was the score when Lens hosted Rennes on 2023-08-20?,,,Lens,Rennes,,2023-08-20,home,Ligue_1,,resolved,fixture,,,,Lens,Rennes,2023-08-20,Ligue_1
+N069,fixture_by_date,easy,match,What was the score when Sampdoria hosted Empoli on 2022-02-19?,,,Sampdoria,Empoli,,2022-02-19,home,Serie_A,,resolved,fixture,,,,Sampdoria,Empoli,2022-02-19,Serie_A
+N070,fixture_season_venue,medium,match,What was the score when Sampdoria hosted Verona in 2021/22?,,,Sampdoria,Verona,2021/22,,home,Serie_A,,resolved,fixture,,,,Sampdoria,Verona,2021-11-27,Serie_A
+N071,fixture_season_venue,medium,match,What was the score when Rennes hosted Angers in 2021/22?,,,Rennes,Angers,2021/22,,home,Ligue_1,,resolved,fixture,,,,Rennes,Angers,2022-03-06,Ligue_1
+N072,fixture_season_venue,medium,match,What was the score when Clermont Foot hosted Angers in 2022/23?,,,Clermont Foot,Angers,2022/23,,home,Ligue_1,,resolved,fixture,,,,Clermont Foot,Angers,2023-04-16,Ligue_1
+N073,fixture_season_venue,medium,match,What was the score when Lorient hosted Lens in 2021/22?,,,Lorient,Lens,2021/22,,home,Ligue_1,,resolved,fixture,,,,Lorient,Lens,2022-02-06,Ligue_1
+N074,fixture_alias,medium,match,What was the score when Aston Villa hosted Man City in 2021/22?,,,Aston Villa,Man City,2021/22,,home,EPL,,resolved,fixture,,,,Aston Villa,Manchester City,2021-12-01,EPL
+N075,fixture_alias,medium,match,What was the score when Villarreal hosted Barca in 2023/24?,,,Villarreal,Barca,2023/24,,home,La_Liga,,resolved,fixture,,,,Villarreal,Barcelona,2023-08-27,La_Liga
+N076,fixture_alias,medium,match,What was the score when Spurs hosted Aston Villa in 2023/24?,,,Spurs,Aston Villa,2023/24,,home,EPL,,resolved,fixture,,,,Tottenham,Aston Villa,2023-11-26,EPL
+N077,fixture_no_venue,medium,match,What was the score between Bologna and Cagliari in 2024/25?,,,Bologna,Cagliari,2024/25,,,Serie_A,,ambiguous,fixture,,,,,,,
+N078,fixture_no_venue,medium,match,What was the score between Lille and Troyes in 2022/23?,,,Lille,Troyes,2022/23,,,Ligue_1,,ambiguous,fixture,,,,,,,
+N079,fixture_no_venue,medium,match,What was the score between Monaco and Lorient in 2022/23?,,,Monaco,Lorient,2022/23,,,Ligue_1,,ambiguous,fixture,,,,,,,
+N080,fixture_no_venue,medium,match,What was the score between Eintracht Frankfurt and Bayern Munich in 2022/23?,,,Eintracht Frankfurt,Bayern Munich,2022/23,,,Bundesliga,,ambiguous,fixture,,,,,,,
+N081,fixture_no_season,hard,match,What was the score in Torino vs Spezia?,,,Torino,Spezia,,,,Serie_A,,ambiguous,fixture,,,,,,,
+N082,fixture_no_season,hard,match,What was the score in Paris Saint Germain vs Nice?,,,Paris Saint Germain,Nice,,,,Ligue_1,,ambiguous,fixture,,,,,,,
+N083,fixture_invalid_date,easy,match,What was the score when Hoffenheim hosted Augsburg on 2022-08-30?,,,Hoffenheim,Augsburg,,2022-08-30,home,Bundesliga,,no_match,fixture,,,,,,,
+N084,fixture_invalid_date,easy,match,What was the score when Inter hosted Atalanta on 2024-03-02?,,,Inter,Atalanta,,2024-03-02,home,Serie_A,,no_match,fixture,,,,,,,
+N085,fixture_wrong_league,medium,match,What was the score when Brighton hosted Brentford in Serie A in 2023/24?,,,Brighton,Brentford,2023/24,,home,Serie_A,,no_match,fixture,,,,,,,
+N086,player_not_in_match,hard,player,How many goals did Theo Hernández score when Roma hosted Udinese in 2022/23?,Theo Hernández,,Roma,Udinese,2022/23,,home,Serie_A,,no_match,player,,,,,,,
+N087,player_surname_only,medium,player,How many minutes did Falcone play when Lecce hosted Bologna in 2024/25?,Falcone,,Lecce,Bologna,2024/25,,home,Serie_A,,resolved,player,Wladimiro Falcone,,,Lecce,Bologna,2025-02-09,Serie_A
+N088,player_shared_first_name,hard,player,What were Juan's stats when Real Valladolid hosted Las Palmas in 2024/25?,Juan,,Real Valladolid,Las Palmas,2024/25,,home,La_Liga,,ambiguous,player,,,,,,,
+N089,player_typo,medium,player,How many goals did Enzo Barrenehea score when Sevilla hosted Valencia in 2024/25?,Enzo Barrenehea,,Sevilla,Valencia,2024/25,,home,La_Liga,,resolved,player,Enzo Barrenechea,,,Sevilla,Valencia,2025-01-11,La_Liga
+N090,player_typo,medium,player,What were Jude Bellingam's stats when Hoffenheim hosted Borussia Dortmund in 2021/22?,Jude Bellingam,,Hoffenheim,Borussia Dortmund,2021/22,,home,Bundesliga,,resolved,player,Jude Bellingham,,,Hoffenheim,Borussia Dortmund,2022-01-22,Bundesliga
+N091,player_surname_only,medium,player,What were Lopy's stats when Reims hosted Lille in 2022/23?,Lopy,,Reims,Lille,2022/23,,home,Ligue_1,,resolved,player,Dion Lopy,,,Reims,Lille,2023-05-06,Ligue_1
+N092,player_surname_only,medium,player,What were Ceïde's stats when AC Milan hosted Sassuolo in 2023/24?,Ceïde,,AC Milan,Sassuolo,2023/24,,home,Serie_A,,resolved,player,Emil Ceïde,,,AC Milan,Sassuolo,2023-12-30,Serie_A
+N093,player_exact_name,easy,player,How many minutes did Christopher Wooh play when Rennes hosted Paris Saint Germain in 2022/23?,Christopher Wooh,,Rennes,Paris Saint Germain,2022/23,,home,Ligue_1,,resolved,player,Christopher Wooh,,,Rennes,Paris Saint Germain,2023-01-15,Ligue_1
+N094,player_typo,medium,player,How many minutes did Roberto Navrro play when Alaves hosted Mallorca in 2024/25?,Roberto Navrro,,Alaves,Mallorca,2024/25,,home,La_Liga,,resolved,player,Roberto Navarro,,,Alaves,Mallorca,2024-11-01,La_Liga
+N095,player_shared_first_name,hard,player,How many goals did Manuel score when Arminia Bielefeld hosted Borussia Dortmund in 2021/22?,Manuel,,Arminia Bielefeld,Borussia Dortmund,2021/22,,home,Bundesliga,,ambiguous,player,,,,,,,
+N096,player_shared_first_name,hard,player,How many goals did Yann score when Frosinone hosted Inter in 2023/24?,Yann,,Frosinone,Inter,2023/24,,home,Serie_A,,ambiguous,player,,,,,,,
+N097,player_typo,medium,player,How many minutes did Shandon Baptise play when Brentford hosted Southampton in 2021/22?,Shandon Baptise,,Brentford,Southampton,2021/22,,home,EPL,,resolved,player,Shandon Baptiste,,,Brentford,Southampton,2022-05-07,EPL
+N098,player_exact_name,easy,player,What were Houssem Aouar's stats when Lyon hosted Angers in 2021/22?,Houssem Aouar,,Lyon,Angers,2021/22,,home,Ligue_1,,resolved,player,Houssem Aouar,,,Lyon,Angers,2022-04-03,Ligue_1
+N099,player_exact_name,easy,player,How many goals did Ángel Correa score when Atletico Madrid hosted Almeria in 2022/23?,Ángel Correa,,Atletico Madrid,Almeria,2022/23,,home,La_Liga,,resolved,player,Ángel Correa,,,Atletico Madrid,Almeria,2023-04-16,La_Liga
+N100,player_exact_name,easy,player,What were Tanguy Zoukrou's stats when Troyes hosted Lille in 2022/23?,Tanguy Zoukrou,,Troyes,Lille,2022/23,,home,Ligue_1,,resolved,player,Tanguy Zoukrou,,,Troyes,Lille,2023-06-03,Ligue_1

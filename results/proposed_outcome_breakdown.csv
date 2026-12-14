@@ -1,0 +1,4 @@
+method,queries,correct_decisions,decision_accuracy,stage_aware_accuracy,automatic_answers,correct_answers,incorrect_answers,correct_ambiguity,correct_no_match,coverage,entity_precision,entity_recall,entity_f1,top1_rate,mrr,mean_gold_gap,gold_gap_queries
+exact_all_fields,56,28,0.5,0.4821,27,22,5,0,6,0.4821,0.8148,0.5789,0.6769,0.5789,0.5789,,0
+fuzzy_all_fields,56,45,0.8036,0.8036,41,35,6,5,5,0.7321,0.8537,0.9211,0.8861,0.9211,0.9211,0.2198,4
+joint_stat,56,56,1.0,1.0,38,38,0,12,6,0.6786,1.0,1.0,1.0,1.0,1.0,0.1985,2
